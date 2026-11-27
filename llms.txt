@@ -1,0 +1,49 @@
+# Pane
+
+> Pane is a living wallpaper for Mac. It turns the weather, the sun, your calendar and your Mac into calm, slowly changing abstract colour ("Your data, as abstract art"). The data itself is never shown. Pane is local-first and private: nothing leaves the Mac except one weather request an hour, and there is no account and no analytics. It needs macOS 14 or later on Apple silicon. Pricing will be €15 a year or €45 once (lifetime); Pane is not on sale yet.
+
+## Key facts
+
+- Platform: macOS 14 or later, Apple silicon.
+- Status: not on sale yet. Planned pricing: €15 per year, or €45 once for lifetime use. Both include every scene and every feature.
+- Privacy: nothing leaves the Mac except one weather request an hour. No account, no analytics, no trackers, no servers.
+- Weather source: MET Norway (CC BY 4.0), refreshed once an hour and cached.
+- Resource use: about 0.12 % CPU, measured on a 5K display; 40 MB of memory for the wallpaper.
+
+## How it works
+
+- Outside: wind, temperature, clouds and rain for your town, from MET Norway, refreshed once an hour.
+- Sun and time: the real sun for where you are, computed on the Mac. Dawn, dusk and night look like dawn, dusk and night.
+- Your day: your next meeting, battery and how hard your Mac is working. Opt-in, and it never leaves your Mac.
+- Changes glide over minutes; nothing jumps.
+- Pane draws a couple of frames a second and lets macOS blend between them. It sleeps when the desktop is covered, an app is full screen or the screen is locked.
+
+## Scenes
+
+Ten scenes. Pick one for every display, or let one scene flow across all of them, or make your own from a photo.
+
+- Bloom: temperature, wind, battery
+- Pebbles: temperature, wind, humidity
+- Silk Light: time of day, wind
+- Mesh: daylight, temperature, wind
+- Lava: your Mac's effort, temperature
+- Prism: sun height, clouds
+- Horizon: the real sun
+- Drift: wind direction, speed
+- Bands: temperature, wind, daylight
+- Halo: your next meeting
+
+## Info corner
+
+- Time, date, the weather and your next events, in thin type in the corner you choose. It can be turned off.
+- Pick the calendars it shows, or none at all.
+- Three typefaces: SF Pro, New York or SF Mono.
+- Light or dark text, following the scene behind it.
+- Hidden from screen sharing and screenshots.
+
+## Links
+
+- [Pane website](https://ptthe13.github.io/pane-site/): overview, scenes, pricing and FAQ
+- [Pricing](https://ptthe13.github.io/pane-site/#pricing): €15 per year or €45 lifetime (not on sale yet)
+- [FAQ](https://ptthe13.github.io/pane-site/#faq): requirements, privacy, weather source, performance
+- [MET Norway licence](https://api.met.no/doc/License): weather data terms

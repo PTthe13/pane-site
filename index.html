@@ -3,18 +3,133 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pane · Your data, as abstract art</title>
-<meta name="description" content="Pane turns the weather, the sun, your calendar and your Mac into a calm, living wallpaper. The data is never shown. You just feel it.">
+<title>Pane · A calm, living wallpaper for Mac</title>
+<meta name="description" content="Pane is a living wallpaper for Mac, moved by the weather, the sun, your calendar and your Mac. Private by design: no account, no analytics. macOS 14 or later.">
+<link rel="canonical" href="https://ptthe13.github.io/pane-site/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0A0A0C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pane">
+<meta property="og:url" content="https://ptthe13.github.io/pane-site/">
 <meta property="og:title" content="Pane · Your data, as abstract art">
 <meta property="og:description" content="A calm, living wallpaper for Mac, moved by the weather, the sun and your day.">
-<meta property="og:image" content="img/og.jpg">
-<meta property="og:type" content="website">
+<meta property="og:image" content="https://ptthe13.github.io/pane-site/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bloom, one of Pane's scenes: a soft warm bloom of colour in a violet field">
+<meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pane · Your data, as abstract art">
+<meta name="twitter:description" content="A calm, living wallpaper for Mac, moved by the weather, the sun and your day.">
+<meta name="twitter:image" content="https://ptthe13.github.io/pane-site/img/og.jpg">
+<meta name="twitter:image:alt" content="Bloom, one of Pane's scenes: a soft warm bloom of colour in a violet field">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icon-256.png">
+<link rel="preload" as="image" type="image/webp" href="img/hero-bloom-1200.webp" imagesrcset="img/hero-bloom-1200.webp 1200w, img/hero-bloom.webp 2400w" imagesizes="(max-width: 1240px) 100vw, 1200px" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Pane?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pane is a living wallpaper for Mac. It turns the weather, the sun, your calendar and your Mac into calm, slowly changing abstract colour. The data itself is never shown: you just feel it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Pane need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Mac with Apple silicon, running macOS 14 or later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Pane cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "€15 a year, or €45 once for lifetime use. Both include every scene and every feature. Pane isn’t on sale yet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Pane collect my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Nothing leaves your Mac except one weather request an hour. There is no account and no analytics. Calendar, battery and Mac activity are opt-in and never leave your Mac."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does the weather come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "From MET Norway, refreshed once an hour and cached. The position of the sun is computed on your Mac."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will Pane slow my Mac down?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pane draws a couple of frames a second and lets macOS blend between them: about 0.12 % CPU on a 5K display and 40 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Pane",
+  "description": "A calm, living wallpaper for Mac. Pane turns the weather, the sun, your calendar and your Mac into slowly changing abstract colour. The data is never shown. Nothing leaves your Mac except one weather request an hour; no account, no analytics.",
+  "url": "https://ptthe13.github.io/pane-site/",
+  "image": "https://ptthe13.github.io/pane-site/img/og.jpg",
+  "screenshot": "https://ptthe13.github.io/pane-site/img/corner-mesh.jpg",
+  "operatingSystem": "macOS 14 or later",
+  "processorRequirements": "Apple silicon",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Living wallpaper",
+  "featureList": [
+    "Ten scenes, moved by real signals: weather, the sun, your calendar, battery and how hard your Mac is working",
+    "Weather from MET Norway, refreshed once an hour",
+    "Sun position computed on your Mac",
+    "One scene per display, or one scene flowing across all displays",
+    "Make your own scene from a photo",
+    "Info corner with time, date, weather and next events, hidden from screen sharing and screenshots",
+    "Sleeps when the desktop is covered, an app is full screen or the screen is locked"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Yearly",
+      "price": "15",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "15",
+        "priceCurrency": "EUR",
+        "billingDuration": "P1Y"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Lifetime",
+      "price": "45",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -35,8 +150,11 @@
 <main>
 
 <section id="top" class="hero" aria-labelledby="hero-h">
-  <img class="hero-img" src="img/hero-bloom.jpg" srcset="img/hero-bloom-1200.jpg 1200w, img/hero-bloom.jpg 2400w" sizes="(max-width: 1240px) 100vw, 1200px"
-       alt="Bloom, one of Pane's scenes: a soft warm bloom of colour in a violet field" width="2400" height="1350" fetchpriority="high">
+  <picture>
+    <source type="image/webp" srcset="img/hero-bloom-1200.webp 1200w, img/hero-bloom.webp 2400w" sizes="(max-width: 1240px) 100vw, 1200px">
+    <img class="hero-img" src="img/hero-bloom-1200.jpg" srcset="img/hero-bloom-1200.jpg 1200w, img/hero-bloom.jpg 2400w" sizes="(max-width: 1240px) 100vw, 1200px"
+         alt="Bloom, one of Pane's scenes: a soft warm bloom of colour in a violet field" width="2400" height="1350" fetchpriority="high">
+  </picture>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-copy">
     <h1 id="hero-h">Your data, as abstract art.</h1>
@@ -79,22 +197,22 @@
     <p class="sub small">Pick one for every display, or let one scene flow across all of them. Or make your own from a photo.</p>
   </div>
   <div class="scenes">
-    <figure><img src="img/scenes/bloom.jpg" alt="Bloom scene" loading="lazy" width="960" height="600"><figcaption>Bloom<span>Temperature · wind · battery</span></figcaption></figure>
-    <figure><img src="img/scenes/pebbles.jpg" alt="Pebbles scene" loading="lazy" width="960" height="600"><figcaption>Pebbles<span>Temperature · wind · humidity</span></figcaption></figure>
-    <figure><img src="img/scenes/silklight.jpg" alt="Silk Light scene" loading="lazy" width="960" height="600"><figcaption>Silk Light<span>Time of day · wind</span></figcaption></figure>
-    <figure><img src="img/scenes/mesh.jpg" alt="Mesh scene" loading="lazy" width="960" height="600"><figcaption>Mesh<span>Daylight · temperature · wind</span></figcaption></figure>
-    <figure><img src="img/scenes/lava.jpg" alt="Lava scene" loading="lazy" width="960" height="600"><figcaption>Lava<span>Your Mac’s effort · temperature</span></figcaption></figure>
-    <figure><img src="img/scenes/prism.jpg" alt="Prism scene" loading="lazy" width="960" height="600"><figcaption>Prism<span>Sun height · clouds</span></figcaption></figure>
-    <figure><img src="img/scenes/horizon.jpg" alt="Horizon scene" loading="lazy" width="960" height="600"><figcaption>Horizon<span>The real sun</span></figcaption></figure>
-    <figure><img src="img/scenes/drift.jpg" alt="Drift scene" loading="lazy" width="960" height="600"><figcaption>Drift<span>Wind direction · speed</span></figcaption></figure>
-    <figure><img src="img/scenes/bands.jpg" alt="Bands scene" loading="lazy" width="960" height="600"><figcaption>Bands<span>Temperature · wind · daylight</span></figcaption></figure>
-    <figure><img src="img/scenes/halo.jpg" alt="Halo scene" loading="lazy" width="960" height="600"><figcaption>Halo<span>Your next meeting</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/bloom.webp"><img src="img/scenes/bloom.jpg" alt="Pane’s Bloom scene, moved by temperature, wind and battery" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Bloom<span>Temperature · wind · battery</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/pebbles.webp"><img src="img/scenes/pebbles.jpg" alt="Pane’s Pebbles scene, moved by temperature, wind and humidity" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Pebbles<span>Temperature · wind · humidity</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/silklight.webp"><img src="img/scenes/silklight.jpg" alt="Pane’s Silk Light scene, moved by the time of day and wind" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Silk Light<span>Time of day · wind</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/mesh.webp"><img src="img/scenes/mesh.jpg" alt="Pane’s Mesh scene, moved by daylight, temperature and wind" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Mesh<span>Daylight · temperature · wind</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/lava.webp"><img src="img/scenes/lava.jpg" alt="Pane’s Lava scene, moved by your Mac’s effort and the temperature" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Lava<span>Your Mac’s effort · temperature</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/prism.webp"><img src="img/scenes/prism.jpg" alt="Pane’s Prism scene, moved by the sun’s height and clouds" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Prism<span>Sun height · clouds</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/horizon.webp"><img src="img/scenes/horizon.jpg" alt="Pane’s Horizon scene, moved by the real sun" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Horizon<span>The real sun</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/drift.webp"><img src="img/scenes/drift.jpg" alt="Pane’s Drift scene, moved by wind direction and speed" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Drift<span>Wind direction · speed</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/bands.webp"><img src="img/scenes/bands.jpg" alt="Pane’s Bands scene, moved by temperature, wind and daylight" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Bands<span>Temperature · wind · daylight</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/scenes/halo.webp"><img src="img/scenes/halo.jpg" alt="Pane’s Halo scene, moved by your next meeting" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Halo<span>Your next meeting</span></figcaption></figure>
   </div>
 </section>
 
 <section class="block twocol" aria-labelledby="corner-h">
   <div class="corner-demo" role="img" aria-label="Pane's info corner over the Mesh scene: time, date, weather and the next two events in thin type">
-    <img src="img/corner-mesh.jpg" alt="" loading="lazy" width="1400" height="788">
+    <picture><source type="image/webp" srcset="img/corner-mesh.webp"><img src="img/corner-mesh.jpg" alt="" loading="lazy" decoding="async" width="1400" height="787"></picture>
     <div class="corner" aria-hidden="true">
       <div class="c-time" id="c-time">19:32</div>
       <div class="c-line" id="c-date">Wednesday, 25 November</div>
@@ -149,6 +267,39 @@
     </div>
   </div>
   <p class="fine center">Pane isn’t on sale yet.</p>
+</section>
+
+<section id="faq" class="block" aria-labelledby="faq-h">
+  <div class="intro">
+    <h2 id="faq-h">Questions.</h2>
+    <p class="sub">The short answers.</p>
+  </div>
+  <div class="faq">
+    <div class="card qa">
+      <h3>What is Pane?</h3>
+      <p>Pane is a living wallpaper for Mac. It turns the weather, the sun, your calendar and your Mac into calm, slowly changing abstract colour. The data itself is never shown: you just feel it.</p>
+    </div>
+    <div class="card qa">
+      <h3>What does Pane need?</h3>
+      <p>A Mac with Apple silicon, running macOS 14 or later.</p>
+    </div>
+    <div class="card qa">
+      <h3>How much does Pane cost?</h3>
+      <p>€15 a year, or €45 once for lifetime use. Both include every scene and every feature. Pane isn’t on sale yet.</p>
+    </div>
+    <div class="card qa">
+      <h3>Does Pane collect my data?</h3>
+      <p>No. Nothing leaves your Mac except one weather request an hour. There is no account and no analytics. Calendar, battery and Mac activity are opt-in and never leave your Mac.</p>
+    </div>
+    <div class="card qa">
+      <h3>Where does the weather come from?</h3>
+      <p>From MET Norway, refreshed once an hour and cached. The position of the sun is computed on your Mac.</p>
+    </div>
+    <div class="card qa">
+      <h3>Will Pane slow my Mac down?</h3>
+      <p>Pane draws a couple of frames a second and lets macOS blend between them: about 0.12 % CPU on a 5K display and 40 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked.</p>
+    </div>
+  </div>
 </section>
 
 </main>
