@@ -22,7 +22,13 @@
 
 ## Scenes
 
-Ten scenes. Pick one for every display, or let one scene flow across all of them, or make your own from a photo.
+Sixteen scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus and Nocturne. Pick one for every display, or let one scene flow across all of them.
+
+## Infinite wallpapers from your photos
+
+Give Pane any photo: it keeps only six colours and turns them into a new moving scene in one of seven compositions (flow, bands, bloom, waves, orbs, rings, prism). "New Variation" makes another from the same colours, so the supply is endless. Scenes can be renamed and kept. The photo never leaves the Mac and is not stored.
+
+Motion speed is adjustable from 0.1× to 10× (1× is the designed speed).
 
 - Bloom: temperature, wind, battery
 - Pebbles: temperature, wind, humidity
