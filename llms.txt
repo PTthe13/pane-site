@@ -1,14 +1,14 @@
 # Pane
 
-> Pane is a living wallpaper for Mac. It turns the weather, the sun, your calendar and your Mac into calm, slowly changing abstract colour ("Your data, as abstract art"). The data itself is never shown. Pane is local-first and private: nothing leaves the Mac except one weather request an hour (plus one licence renewal a year on the yearly plan), and there is no account and no analytics. It needs macOS 14 or later on Apple silicon. It costs €15 a year or €45 once (lifetime), VAT included, with a 7-day free trial. Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
+> Pane is a living wallpaper for Mac. It turns the weather, the sun, your calendar and your Mac into calm, slowly changing abstract colour ("Your data, as abstract art"). The data itself is never shown. Pane is local-first and private: nothing leaves the Mac except one weather request an hour, and there is no account and no analytics. It needs macOS 14 or later on Apple silicon. It costs €25 once (lifetime licence), with a 7-day free trial. Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
 
 ## Key facts
 
 - Platform: macOS 14 or later, Apple silicon.
-- Price: €15 per year, or €45 once for lifetime use (VAT included). Both include every scene and every feature. 7-day free trial.
+- Price: €25 once, lifetime licence. Every scene and every feature. 7-day free trial.
 - Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
-- Buy: yearly https://buy.stripe.com/7sY3cwdts0aJfqs6uRd3i00 · lifetime https://buy.stripe.com/5kQ7sM4WWf5Ddik2eBd3i01
-- Privacy: nothing leaves the Mac except one weather request an hour, plus one licence renewal a year on the yearly plan. Licence keys are checked on the Mac. No account, no analytics, no trackers.
+- Buy: https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02
+- Privacy: nothing leaves the Mac except one weather request an hour. Licence keys are checked on the Mac. No account, no analytics, no trackers.
 - Weather source: MET Norway (CC BY 4.0), refreshed once an hour and cached.
 - Resource use: about 0.12 % CPU, measured on a 5K display; 40 MB of memory for the wallpaper.
 
@@ -46,6 +46,6 @@ Ten scenes. Pick one for every display, or let one scene flow across all of them
 ## Links
 
 - [Pane website](https://ptthe13.github.io/pane-site/): overview, scenes, pricing and FAQ
-- [Pricing](https://ptthe13.github.io/pane-site/#pricing): €15 per year or €45 lifetime (7-day free trial)
+- [Pricing](https://ptthe13.github.io/pane-site/#pricing): €25 lifetime (7-day free trial)
 - [FAQ](https://ptthe13.github.io/pane-site/#faq): requirements, privacy, weather source, performance
 - [MET Norway licence](https://api.met.no/doc/License): weather data terms
