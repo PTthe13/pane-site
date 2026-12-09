@@ -6,6 +6,8 @@
 
 - Platform: macOS 14 or later, Apple silicon.
 - Price: €25 once, lifetime licence. Every scene and every feature. 7-day free trial.
+- Scenes: 16 built-in, plus infinite scenes made from your own photos (seven compositions, endless variations).
+- Current version: 0.3.2.
 - Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
 - Buy: https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02
 - Privacy: nothing leaves the Mac except one weather request an hour. Licence keys are checked on the Mac. No account, no analytics, no trackers.
