@@ -182,3 +182,24 @@ picture { display: contents; }
 .infinite figcaption { font-size: 15px; font-weight: 600; }
 .infinite figcaption span { display: block; font-weight: 400; font-size: 13px; color: var(--faint); }
 .infinite .source img { outline: 2px dashed rgba(255,255,255,.35); outline-offset: 3px; }
+
+/* wallpaper gallery */
+.crumbs { display: block; font-size: 13px; color: var(--faint); margin-bottom: -48px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.h1s { font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.03em; }
+.h3 { font-size: 22px; line-height: 1.2; font-weight: 600; margin: 0; }
+.lead2 { font-size: 18px; color: var(--ink-2); }
+.wp-hero img { width: 100%; height: auto; border-radius: 22px; box-shadow: 0 30px 80px rgba(0,0,0,.45), inset 0 0 0 1px var(--line); }
+.wp-info { align-items: start; }
+.wp h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.02; letter-spacing: -0.03em; }
+.dls { display: flex; flex-direction: column; gap: 10px; }
+.dl { display: flex; flex-direction: column; padding: 14px 18px; border-radius: 14px; background: var(--surface); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); text-decoration: none; transition: background-color .2s ease; }
+.dl:hover { background: #1c1c22; }
+.dl b { font-size: 16px; }
+.dl span { font-size: 13px; color: var(--muted); }
+.phone img { width: 150px; height: auto; border-radius: 22px; box-shadow: 0 20px 50px rgba(0,0,0,.45), inset 0 0 0 1px var(--line); }
+.cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+.cta > div { max-width: 620px; display: flex; flex-direction: column; gap: 6px; }
+.cardlink { display: block; }
+.scenes figcaption a { color: var(--ink); text-decoration: none; }
+.scenes figcaption a:hover { text-decoration: underline; }

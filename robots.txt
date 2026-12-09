@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ptthe13.github.io/pane-site/sitemap.xml
+Sitemap: https://pane.pedrothomaz.pt/sitemap.xml
