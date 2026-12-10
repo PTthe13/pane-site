@@ -89,7 +89,7 @@
       "name": "Will Pane slow my Mac down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pane draws a couple of frames a second and lets macOS blend between them: about 0.12 % CPU on a 5K display and 40 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked."
+        "text": "Pane draws a couple of frames a second and lets macOS blend between them: well under 1 % CPU (about 0.3 % with three displays) and under 100 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked."
       }
     }
   ]
@@ -157,6 +157,8 @@
     <img class="hero-img" src="img/hero-bloom-1200.jpg" srcset="img/hero-bloom-1200.jpg 1200w, img/hero-bloom.jpg 2400w" sizes="(max-width: 1240px) 100vw, 1200px"
          alt="Bloom, one of Pane's scenes: a soft warm bloom of colour in a violet field" width="2400" height="1350" fetchpriority="high">
   </picture>
+  <video class="hero-video" data-src="/video/bloom.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <span class="speed-note" aria-hidden="true">Bloom, moving 4× faster</span>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-copy">
     <h1 id="hero-h">Your data, as abstract art.</h1>
@@ -199,22 +201,22 @@
     <p class="sub small">Pick one for every display, or let one scene flow across all of them. Or make endless new ones from your photos.</p>
   </div>
   <div class="scenes">
-    <figure><picture><source type="image/webp" srcset="img/scenes/bloom.webp"><img src="img/scenes/bloom.jpg" alt="Pane’s Bloom scene, moved by temperature, wind and battery" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Bloom<span>Temperature · wind · battery</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/pebbles.webp"><img src="img/scenes/pebbles.jpg" alt="Pane’s Pebbles scene, moved by temperature, wind and humidity" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Pebbles<span>Temperature · wind · humidity</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/silklight.webp"><img src="img/scenes/silklight.jpg" alt="Pane’s Silk Light scene, moved by the time of day and wind" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Silk Light<span>Time of day · wind</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/mesh.webp"><img src="img/scenes/mesh.jpg" alt="Pane’s Mesh scene, moved by daylight, temperature and wind" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Mesh<span>Daylight · temperature · wind</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/lava.webp"><img src="img/scenes/lava.jpg" alt="Pane’s Lava scene, moved by your Mac’s effort and the temperature" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Lava<span>Your Mac’s effort · temperature</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/prism.webp"><img src="img/scenes/prism.jpg" alt="Pane’s Prism scene, moved by the sun’s height and clouds" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Prism<span>Sun height · clouds</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/horizon.webp"><img src="img/scenes/horizon.jpg" alt="Pane’s Horizon scene, moved by the real sun" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Horizon<span>The real sun</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/drift.webp"><img src="img/scenes/drift.jpg" alt="Pane’s Drift scene, moved by wind direction and speed" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Drift<span>Wind direction · speed</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/bands.webp"><img src="img/scenes/bands.jpg" alt="Pane’s Bands scene, moved by temperature, wind and daylight" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Bands<span>Temperature · wind · daylight</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/halo.webp"><img src="img/scenes/halo.jpg" alt="Pane’s Halo scene, moved by your next meeting" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Halo<span>Your next meeting</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/dune.webp"><img src="img/scenes/dune.jpg" alt="Pane’s Dune scene: warm sand and terracotta bands" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Dune<span>Wind · daylight · warmth</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/lagoon.webp"><img src="img/scenes/lagoon.jpg" alt="Pane’s Lagoon scene: teal and aqua orbs" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Lagoon<span>Wind · daylight · warmth</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/aurora.webp"><img src="img/scenes/aurora.jpg" alt="Pane’s Aurora scene: green and violet light waves" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Aurora<span>Wind · daylight · warmth</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/ember.webp"><img src="img/scenes/ember.jpg" alt="Pane’s Ember scene: a deep red bloom" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Ember<span>Wind · daylight · warmth</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/citrus.webp"><img src="img/scenes/citrus.jpg" alt="Pane’s Citrus scene: lime, lemon, orange and pink bands" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Citrus<span>Wind · daylight · warmth</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/scenes/nocturne.webp"><img src="img/scenes/nocturne.jpg" alt="Pane’s Nocturne scene: an indigo, rose and gold ring" loading="lazy" decoding="async" width="960" height="600"></picture><figcaption>Nocturne<span>Wind · daylight · warmth</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/bloom.mp4"><picture><source type="image/webp" srcset="img/scenes/bloom.webp"><img src="img/scenes/bloom.jpg" alt="Pane’s Bloom scene, moved by temperature, wind and battery" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Bloom<span>Temperature · wind · battery</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/pebbles.mp4"><picture><source type="image/webp" srcset="img/scenes/pebbles.webp"><img src="img/scenes/pebbles.jpg" alt="Pane’s Pebbles scene, moved by temperature, wind and humidity" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Pebbles<span>Temperature · wind · humidity</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/silklight.mp4"><picture><source type="image/webp" srcset="img/scenes/silklight.webp"><img src="img/scenes/silklight.jpg" alt="Pane’s Silk Light scene, moved by the time of day and wind" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Silk Light<span>Time of day · wind</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/mesh.mp4"><picture><source type="image/webp" srcset="img/scenes/mesh.webp"><img src="img/scenes/mesh.jpg" alt="Pane’s Mesh scene, moved by daylight, temperature and wind" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Mesh<span>Daylight · temperature · wind</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/lava.mp4"><picture><source type="image/webp" srcset="img/scenes/lava.webp"><img src="img/scenes/lava.jpg" alt="Pane’s Lava scene, moved by your Mac’s effort and the temperature" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Lava<span>Your Mac’s effort · temperature</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/prism.mp4"><picture><source type="image/webp" srcset="img/scenes/prism.webp"><img src="img/scenes/prism.jpg" alt="Pane’s Prism scene, moved by the sun’s height and clouds" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Prism<span>Sun height · clouds</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/horizon.mp4"><picture><source type="image/webp" srcset="img/scenes/horizon.webp"><img src="img/scenes/horizon.jpg" alt="Pane’s Horizon scene, moved by the real sun" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Horizon<span>The real sun</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/drift.mp4"><picture><source type="image/webp" srcset="img/scenes/drift.webp"><img src="img/scenes/drift.jpg" alt="Pane’s Drift scene, moved by wind direction and speed" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Drift<span>Wind direction · speed</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/bands.mp4"><picture><source type="image/webp" srcset="img/scenes/bands.webp"><img src="img/scenes/bands.jpg" alt="Pane’s Bands scene, moved by temperature, wind and daylight" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Bands<span>Temperature · wind · daylight</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/halo.mp4"><picture><source type="image/webp" srcset="img/scenes/halo.webp"><img src="img/scenes/halo.jpg" alt="Pane’s Halo scene, moved by your next meeting" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Halo<span>Your next meeting</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/dune.mp4"><picture><source type="image/webp" srcset="img/scenes/dune.webp"><img src="img/scenes/dune.jpg" alt="Pane’s Dune scene: warm sand and terracotta bands" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Dune<span>Wind · daylight · warmth</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/lagoon.mp4"><picture><source type="image/webp" srcset="img/scenes/lagoon.webp"><img src="img/scenes/lagoon.jpg" alt="Pane’s Lagoon scene: teal and aqua orbs" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Lagoon<span>Wind · daylight · warmth</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/aurora.mp4"><picture><source type="image/webp" srcset="img/scenes/aurora.webp"><img src="img/scenes/aurora.jpg" alt="Pane’s Aurora scene: green and violet light waves" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Aurora<span>Wind · daylight · warmth</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/ember.mp4"><picture><source type="image/webp" srcset="img/scenes/ember.webp"><img src="img/scenes/ember.jpg" alt="Pane’s Ember scene: a deep red bloom" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Ember<span>Wind · daylight · warmth</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/citrus.mp4"><picture><source type="image/webp" srcset="img/scenes/citrus.webp"><img src="img/scenes/citrus.jpg" alt="Pane’s Citrus scene: lime, lemon, orange and pink bands" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Citrus<span>Wind · daylight · warmth</span></figcaption></figure>
+    <figure><span class="vwrap" data-hover-video="/video/nocturne.mp4"><picture><source type="image/webp" srcset="img/scenes/nocturne.webp"><img src="img/scenes/nocturne.jpg" alt="Pane’s Nocturne scene: an indigo, rose and gold ring" loading="lazy" decoding="async" width="960" height="600"></picture></span><figcaption>Nocturne<span>Wind · daylight · warmth</span></figcaption></figure>
   </div>
   <p class="sub small"><a href="/wallpapers/">Download all sixteen as free wallpapers for Mac and iPhone →</a></p>
 </section>
@@ -268,8 +270,8 @@
     <p class="sub">Nothing leaves your Mac except one weather request an hour. No account, no analytics.</p>
   </div>
   <div class="stats">
-    <div class="card stat"><b>0.12 %</b><span>CPU, measured on a 5K display</span></div>
-    <div class="card stat"><b>40 MB</b><span>of memory for the wallpaper</span></div>
+    <div class="card stat"><b>0.3 %</b><span>CPU on average, measured with three displays</span></div>
+    <div class="card stat"><b>&lt;100 MB</b><span>of memory for the wallpaper</span></div>
     <div class="card stat"><b>1 / h</b><span>weather request, cached</span></div>
     <div class="card stat"><b>0</b><span>accounts, trackers or analytics</span></div>
   </div>
@@ -323,7 +325,7 @@
     </div>
     <div class="card qa">
       <h3>Will Pane slow my Mac down?</h3>
-      <p>Pane draws a couple of frames a second and lets macOS blend between them: about 0.12 % CPU on a 5K display and 40 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked.</p>
+      <p>Pane draws a couple of frames a second and lets macOS blend between them: well under 1 % CPU (about 0.3 % with three displays) and under 100 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked.</p>
     </div>
   </div>
 </section>
@@ -349,5 +351,6 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
 </script>
+<script src="/js/motion.js" defer></script>
 </body>
 </html>
