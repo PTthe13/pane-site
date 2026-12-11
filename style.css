@@ -218,3 +218,6 @@ picture { display: contents; }
 /* MacPip badge in the footer */
 .foot .macpip { display: inline-block; line-height: 0; }
 .foot .macpip img { height: 58px; width: auto; }
+/* Product Hunt badge next to it */
+.foot .ph { display: inline-block; line-height: 0; }
+.foot .ph img { height: 54px; width: auto; }
