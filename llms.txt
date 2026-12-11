@@ -54,6 +54,7 @@ Motion speed is adjustable from 0.1× to 10× (1× is the designed speed).
 ## Links
 
 - [Pane website](https://pane.pedrothomaz.pt/): overview, scenes, pricing and FAQ
+- [Blog](https://pane.pedrothomaz.pt/blog/): notes on calm software and living wallpapers, e.g. measured battery and CPU use
 - [Pricing](https://pane.pedrothomaz.pt/#pricing): €25 lifetime (7-day free trial)
 - [FAQ](https://pane.pedrothomaz.pt/#faq): requirements, privacy, weather source, performance
 - [MET Norway licence](https://api.met.no/doc/License): weather data terms

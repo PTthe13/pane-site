@@ -121,4 +121,13 @@
     <image:image><image:loc>https://pane.pedrothomaz.pt/img/wallpapers/nocturne-1600.jpg</image:loc></image:image>
     <image:image><image:loc>https://pane.pedrothomaz.pt/img/wallpapers/nocturne-phone.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://pane.pedrothomaz.pt/blog/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://pane.pedrothomaz.pt/img/scenes/lava.jpg</image:loc></image:image>
+  </url>
 </urlset>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(location.hostname.endsWith("github.io"))location.replace("https://pane.pedrothomaz.pt"+location.pathname.replace(/^\/pane-site/,"")+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do live wallpapers drain your MacBook&#x27;s battery? We measured ours · Pane</title>
+<meta name="description" content="Most live wallpapers are video loops running all day. Here is where the energy actually goes, what to look for, and the numbers we measured for Pane.">
+<link rel="canonical" href="https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pane">
+<meta property="og:title" content="Do live wallpapers drain your MacBook&#x27;s battery? We measured ours · Pane">
+<meta property="og:description" content="Most live wallpapers are video loops running all day. Here is where the energy actually goes, what to look for, and the numbers we measured for Pane.">
+<meta property="og:url" content="https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/">
+<meta property="og:image" content="https://pane.pedrothomaz.pt/img/scenes/lava.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pane.pedrothomaz.pt/img/scenes/lava.jpg">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/icon-256.png">
+<link rel="alternate" type="application/rss+xml" title="Pane blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Do live wallpapers drain your MacBook's battery? We measured ours", "description": "Most live wallpapers are video loops running all day. Here is where the energy actually goes, what to look for, and the numbers we measured for Pane.", "datePublished": "2026-12-11", "url": "https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/", "image": "https://pane.pedrothomaz.pt/img/scenes/lava.jpg", "mainEntityOfPage": "https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/", "author": {"@type": "Person", "name": "Pedro Thomaz"}, "publisher": {"@type": "Organization", "name": "Pane", "url": "https://pane.pedrothomaz.pt/"}}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/" aria-label="Pane, home"><img src="/img/icon-256.png" alt="" width="34" height="34"><span>Pane</span></a>
+  <nav aria-label="Main">
+    <a class="navlink" href="/blog/">Blog</a>
+    <a class="navlink" href="/wallpapers/">Free wallpapers</a>
+    <a class="navlink" href="/#pricing">Pricing</a>
+    <a class="btn btn-light btn-sm" href="https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg">Try Pane free</a>
+  </nav>
+</header>
+<main>
+<article class="post">
+  <p class="crumbs"><a href="/blog/">Blog</a> · <time datetime="2026-12-11">11 December 2026</time></p>
+  <h1 class="h1s">Do live wallpapers drain your MacBook&#x27;s battery? We measured ours</h1>
+  <p class="lead2">Most live wallpapers are video loops running all day. Here is where the energy actually goes, what to look for, and the numbers we measured for Pane.</p>
+  <picture><source type="image/webp" srcset="/img/scenes/lava.webp"><img class="post-hero" src="/img/scenes/lava.jpg" alt="" width="960" height="600"></picture>
+  <div class="prose">
+<p>It's the first question people ask about any moving wallpaper, and it's a fair one. Search for it and you'll find old forum threads with no answer and vendor FAQs saying &quot;barely&quot;. What you won't find is a number.</p>
+<p>So here are ours, along with what actually costs energy, so you can judge any wallpaper app, not just Pane.</p>
+<h2>Where the energy goes</h2>
+<p>A wallpaper doesn't use power because it moves. It uses power because of <strong>how often something gets redrawn</strong>, and <strong>how much work each redraw takes</strong>.</p>
+<ul><li><strong>Video wallpapers</strong> decode a compressed video, usually 4K at 30 or 60 frames a second, all day. Apple silicon has very efficient video decoders, so this is cheaper than it used to be, but it still means 30 to 60 full-screen frames every second, on every display.</li><li><strong>Real-time 3D or web wallpapers</strong> run a render loop, often at the display's refresh rate. A web page as a wallpaper is a whole browser engine left running behind your windows.</li><li><strong>Pre-rendered &quot;dynamic&quot; wallpapers,</strong> like Apple's own, swap a still image a few times a day. They cost next to nothing, and they also barely move.</li></ul>
+<p>The rest is housekeeping, and it matters just as much. Does the app stop when you can't see the desktop? When an app is full screen? When the screen is locked? Most of the time your desktop is covered by windows. A wallpaper that keeps rendering behind them is spending energy on pixels nobody sees.</p>
+<h2>What Pane does differently</h2>
+<p>Pane's scenes move slowly on purpose: clouds drift with the wind, colour follows the real sun. Slow motion doesn't need 60 frames a second. So Pane draws <strong>a couple of frames a second</strong> and lets macOS cross-fade between them. The compositor does that blending, and it's work your Mac is already doing for every window. Your eye sees continuous movement; the GPU sees about two frames a second.</p>
+<p>On top of that, by default Pane:</p>
+<ul><li><strong>Sleeps</strong> when the desktop is covered, when an app is full screen, and when the screen is locked.</li><li><strong>Pauses</strong> in Low Power Mode.</li><li><strong>Halves its frame rate</strong> on battery.</li></ul>
+<h2>The numbers</h2>
+<p>We measured the Pane agent as the real wallpaper on an M1 Max on mains power: a 5K main display (7680×3240 pixels), the built-in Retina screen, and a third portrait display. CPU is total process time over 60 seconds. Energy is Activity Monitor's Energy Impact, averaged over 30 samples. Nothing was paused during the runs.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Setup</th><th>CPU</th><th>Memory</th><th>Energy Impact</th></tr></thead><tbody>
+<tr><td>5K display only</td><td>0.12 %</td><td>40 MB</td><td>0.06</td></tr>
+<tr><td>5K + built-in</td><td>0.17 %</td><td>57 MB</td><td>0.12</td></tr>
+<tr><td>All three displays</td><td>0.22 %</td><td>64 MB</td><td>0.15</td></tr></tbody></table></div>
+<p>For scale, open Activity Monitor now and compare those figures with your browser or chat app. Screen brightness will matter far more to your battery than Pane does. We publish these numbers because &quot;barely&quot; isn't a number.</p>
+<h2>How to check any wallpaper app yourself</h2>
+<ol><li>Open <strong>Activity Monitor → Energy</strong>. Sort by &quot;Energy Impact&quot;, and watch the wallpaper app for a minute with the desktop visible.</li><li>Then cover the desktop with a full-screen app. A well-behaved wallpaper should drop to roughly zero.</li><li>Unplug, and check again. Does the app do anything different on battery?</li><li>Look in its settings for pause rules: covered, full screen, locked, Low Power Mode.</li></ol>
+<p>If an app passes all four checks, you can stop worrying about it.</p>
+<h2>Try it</h2>
+<p>Pane is a living wallpaper for Mac: calm, abstract colour moved by your weather, the real sun and your day. Watch it in Activity Monitor yourself during the 7-day free trial. After that it's €25 once, with no subscription.</p>
+<p><a href="https://pane.pedrothomaz.pt/?ref=blog-battery">Download Pane</a></p>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Pane · Your data, as abstract art.</span>
+  <span><a href="/blog/">Blog</a> · <a href="/wallpapers/">Free wallpapers</a> · <a href="/">Pane, a living wallpaper for Mac</a></span>
+</footer>
+</div>
+</body>
+</html>
