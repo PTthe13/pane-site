@@ -30,6 +30,8 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icon-256.png">
 <link rel="preload" as="image" type="image/webp" href="img/hero-bloom-1200.webp" imagesrcset="img/hero-bloom-1200.webp 1200w, img/hero-bloom.webp 2400w" imagesizes="(max-width: 1240px) 100vw, 1200px" fetchpriority="high">
+<link rel="alternate" type="text/markdown" title="Pane, for AI assistants" href="/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Pane blog" href="/blog/feed.xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -91,6 +93,38 @@
         "@type": "Answer",
         "text": "Pane draws a couple of frames a second and lets macOS blend between them: well under 1 % CPU (about 0.3 % with three displays) and under 100 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Pane work on Intel Macs or Windows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Pane needs a Mac with Apple silicon (M1 or later) running macOS 14 Sonoma or later. There is no Windows or Intel version."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a live wallpaper drain my MacBook battery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not Pane. It halves its frame rate on battery, pauses in Low Power Mode and sleeps whenever the desktop is hidden. We measured 0.12–0.22 % CPU and 40–64 MB of memory on one to three displays, including a 5K display."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is Pane different from video wallpapers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Video wallpaper apps loop recorded clips at 30–60 frames a second. Pane draws abstract scenes live from real signals (weather, the sun, your day) at a couple of frames a second, so it never repeats, stays calm and uses very little power."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Pane have a screen saver, Shortcuts and Focus support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Pane comes with a matching screen saver, can set your Lock Screen to match, has Shortcuts actions (set a scene, pause, save a still, send your own values) and a Focus filter."
+      }
     }
   ]
 }
@@ -127,9 +161,70 @@
       "price": "25",
       "priceCurrency": "EUR",
       "availability": "https://schema.org/InStock",
-      "url": "https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02"
+      "url": "https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02",
+      "description": "Lifetime licence, one-time payment. 7-day free trial, no account needed."
     }
-  ]}
+  ],
+  "@id": "https://pane.pedrothomaz.pt/#app",
+  "author": {
+    "@id": "https://pane.pedrothomaz.pt/#maker"
+  },
+  "publisher": {
+    "@id": "https://pane.pedrothomaz.pt/#org"
+  },
+  "isAccessibleForFree": false,
+  "sameAs": [
+    "https://www.producthunt.com/products/pane-3",
+    "https://macpip.com/apps/pane"
+  ],
+  "installUrl": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
+  "releaseNotes": "https://pane.pedrothomaz.pt/version.json",
+  "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pane.pedrothomaz.pt/#site",
+      "url": "https://pane.pedrothomaz.pt/",
+      "name": "Pane",
+      "description": "Pane, a calm, living wallpaper for Mac.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://pane.pedrothomaz.pt/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pane.pedrothomaz.pt/#org",
+      "name": "Pane",
+      "url": "https://pane.pedrothomaz.pt/",
+      "logo": "https://pane.pedrothomaz.pt/img/icon-256.png",
+      "founder": {
+        "@id": "https://pane.pedrothomaz.pt/#maker"
+      },
+      "sameAs": [
+        "https://www.producthunt.com/products/pane-3",
+        "https://macpip.com/apps/pane",
+        "https://github.com/PTthe13/pane-site"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pane.pedrothomaz.pt/#maker",
+      "name": "Pedro Thomaz",
+      "url": "https://pedrothomaz.pt/",
+      "jobTitle": "Independent Mac app developer",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Leiria, Portugal"
+      }
+    }
+  ]
+}
 </script>
 </head>
 <body>
@@ -328,6 +423,22 @@
     <div class="card qa">
       <h3>Will Pane slow my Mac down?</h3>
       <p>Pane draws a couple of frames a second and lets macOS blend between them: well under 1 % CPU (about 0.3 % with three displays) and under 100 MB of memory. It sleeps when your desktop is covered, an app is full screen or the screen is locked.</p>
+    </div>
+    <div class="card qa">
+      <h3>Does Pane work on Intel Macs or Windows?</h3>
+      <p>No. Pane needs a Mac with Apple silicon (M1 or later) running macOS 14 Sonoma or later. There is no Windows or Intel version.</p>
+    </div>
+    <div class="card qa">
+      <h3>Will a live wallpaper drain my MacBook battery?</h3>
+      <p>Not Pane. It halves its frame rate on battery, pauses in Low Power Mode and sleeps whenever the desktop is hidden. We measured 0.12–0.22 % CPU and 40–64 MB of memory on one to three displays, including a 5K display. <a href="/blog/live-wallpaper-battery-mac/">How we measured it</a>.</p>
+    </div>
+    <div class="card qa">
+      <h3>How is Pane different from video wallpapers?</h3>
+      <p>Video wallpaper apps loop recorded clips at 30–60 frames a second. Pane draws abstract scenes live from real signals (weather, the sun, your day) at a couple of frames a second, so it never repeats, stays calm and uses very little power.</p>
+    </div>
+    <div class="card qa">
+      <h3>Does Pane have a screen saver, Shortcuts and Focus support?</h3>
+      <p>Yes. Pane comes with a matching screen saver, can set your Lock Screen to match, has Shortcuts actions (set a scene, pause, save a still, send your own values) and a Focus filter.</p>
     </div>
   </div>
 </section>
