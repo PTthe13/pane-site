@@ -1,5 +1,5 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "url": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
-  "notes": "Pane no longer makes any licence requests: your key is checked on your Mac, once."
+  "notes": "Check for Updates is now in the menu bar menu and the Pane menu. Pane only looks when you ask."
 }
