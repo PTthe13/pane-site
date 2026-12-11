@@ -80,6 +80,7 @@ nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(16px, 2.5v
 .hero-copy { position: relative; padding: clamp(24px, 5vw, 64px); display: flex; flex-direction: column; gap: 18px; max-width: 780px; }
 h1 { font-size: clamp(42px, 7vw, 84px); line-height: 1.02; font-weight: 700; letter-spacing: -0.03em; text-wrap: balance; }
 .lead { font-size: clamp(17px, 1.6vw, 19px); color: #E2E2E8; max-width: 560px; }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #E2E2E8; margin-bottom: -6px; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
 .fine { font-size: 13px; color: var(--ink-2); }
 .hero .fine { margin-left: 4px; }
