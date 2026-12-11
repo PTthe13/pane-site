@@ -213,3 +213,7 @@ picture { display: contents; }
 .hover-video.on { opacity: 1; }
 .wp-hero { position: relative; border-radius: 22px; overflow: hidden; }
 .wp-hero img { border-radius: 0; }
+
+/* MacPip badge in the footer */
+.foot .macpip { display: inline-block; line-height: 0; }
+.foot .macpip img { height: 58px; width: auto; }
