@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(location.hostname.endsWith("github.io"))location.replace("https://pane.pedrothomaz.pt"+location.pathname.replace(/^\/pane-site/,"")+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why gradient wallpapers band, and how grain fixes it · Pane</title>
+<meta name="description" content="Smooth gradients often show visible steps on big Mac screens. Here&#x27;s why banding happens, and why a fine film grain makes gradients look smooth again.">
+<link rel="canonical" href="https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pane">
+<meta property="og:title" content="Why gradient wallpapers band, and how grain fixes it · Pane">
+<meta property="og:description" content="Smooth gradients often show visible steps on big Mac screens. Here&#x27;s why banding happens, and why a fine film grain makes gradients look smooth again.">
+<meta property="og:url" content="https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/">
+<meta property="og:image" content="https://pane.pedrothomaz.pt/img/scenes/dune.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pane.pedrothomaz.pt/img/scenes/dune.jpg">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/icon-256.png">
+<link rel="alternate" type="application/rss+xml" title="Pane blog" href="/blog/feed.xml">
+<link rel="alternate" type="text/markdown" href="/blog/wallpaper-banding-grain/index.md">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Why gradient wallpapers band, and how grain fixes it", "description": "Smooth gradients often show visible steps on big Mac screens. Here's why banding happens, and why a fine film grain makes gradients look smooth again.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "url": "https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/", "image": "https://pane.pedrothomaz.pt/img/scenes/dune.jpg", "mainEntityOfPage": "https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/", "inLanguage": "en", "keywords": "gradient banding wallpaper", "author": {"@type": "Person", "@id": "https://pane.pedrothomaz.pt/#maker", "name": "Pedro Thomaz", "url": "https://pedrothomaz.pt/"}, "publisher": {"@type": "Organization", "@id": "https://pane.pedrothomaz.pt/#org", "name": "Pane", "url": "https://pane.pedrothomaz.pt/", "logo": "https://pane.pedrothomaz.pt/img/icon-256.png"}, "about": {"@id": "https://pane.pedrothomaz.pt/#app"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pane", "item": "https://pane.pedrothomaz.pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pane.pedrothomaz.pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Why gradient wallpapers band, and how grain fixes it", "item": "https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does my gradient wallpaper have stripes?", "acceptedAnswer": {"@type": "Answer", "text": "That's banding. Most images have only 256 levels per colour channel, so a subtle gradient stretched across a large screen jumps visibly from one shade to the next. Compression makes it worse."}}, {"@type": "Question", "name": "How do I fix banding in a wallpaper?", "acceptedAnswer": {"@type": "Answer", "text": "Use an image with fine grain (dithering) at your screen's native resolution, avoid heavily compressed JPEGs, and use an image at least as large as your display so it isn't scaled."}}, {"@type": "Question", "name": "Why do gradient wallpapers have grain?", "acceptedAnswer": {"@type": "Answer", "text": "A fine grain dithers the gradient: it breaks up the hard steps between shades so your eye sees a smooth transition. It also gives the image a softer, more film-like feel."}}]}]</script>
+<meta property="article:published_time" content="2026-12-11">
+<meta name="author" content="Pedro Thomaz">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/" aria-label="Pane, home"><img src="/img/icon-256.png" alt="" width="34" height="34"><span>Pane</span></a>
+  <nav aria-label="Main">
+    <a class="navlink" href="/blog/">Blog</a>
+    <a class="navlink" href="/wallpapers/">Free wallpapers</a>
+    <a class="navlink" href="/#pricing">Pricing</a>
+    <a class="btn btn-light btn-sm" href="https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg">Try Pane free</a>
+  </nav>
+</header>
+<main>
+<article class="post">
+  <p class="crumbs"><a href="/blog/">Blog</a> · <time datetime="2026-12-11">11 December 2026</time></p>
+  <h1 class="h1s">Why gradient wallpapers band, and how grain fixes it</h1>
+  <p class="lead2">Smooth gradients often show visible steps on big Mac screens. Here&#x27;s why banding happens, and why a fine film grain makes gradients look smooth again.</p>
+  <picture><source type="image/webp" srcset="/img/scenes/dune.webp"><img class="post-hero" src="/img/scenes/dune.jpg" alt="" width="960" height="600"></picture>
+  <div class="prose">
+<p>You find a beautiful soft gradient, set it as your wallpaper, and on your big screen it isn't smooth at all. You can see stripes: faint steps where one shade jumps to the next, like contour lines across the sky.</p>
+<p>That's <strong>banding</strong>, and it's one of the most common reasons a gradient wallpaper looks cheap. The fix is surprising: add noise.</p>
+<h2>Why banding happens</h2>
+<p>Most images store each colour channel with <strong>8 bits</strong>: 256 levels from dark to light. That sounds like plenty, until you stretch a gradient across a screen 5,000 pixels wide.</p>
+<p>Say your gradient goes from a deep violet to a slightly lighter violet. The two colours might be only 30 levels apart. Spread 30 steps across 5,000 pixels and each step is a band about 170 pixels wide, with a hard edge between neighbours. Your eye is very good at seeing edges, so it finds every one.</p>
+<p>It gets worse when:</p>
+<ul><li>the gradient is <strong>subtle</strong> (few levels between start and end),</li><li>the image is <strong>compressed</strong> (JPEG smooths away fine detail, then adds blocky steps),</li><li>the screen is <strong>large</strong> and <strong>bright</strong>.</li></ul>
+<p>Soft, muted gradients, the kind people want for a calm desktop, are the most likely to band.</p>
+<h2>Why grain fixes it</h2>
+<p>The fix is called <strong>dithering</strong>. Instead of letting a whole region sit on one level and then jump, you add a tiny bit of random noise to every pixel. Neighbouring pixels land on slightly different levels, so the hard edges dissolve into a fine texture. Your eye averages the texture and sees a smooth gradient, with more apparent shades than the file actually contains.</p>
+<p>Film photographers never had this problem, because film grain did the dithering for them. That's also why a little grain makes a digital gradient feel more physical, more like a print than a screen.</p>
+<p>Two details matter:</p>
+<ul><li><strong>The grain must be fine.</strong> It should be about one pixel in size, at the display's native resolution. Scaled-up grain looks like dirt.</li><li><strong>It must be subtle.</strong> Just enough to break the bands, not enough to look noisy.</li></ul>
+<h2>Why many grainy wallpapers still look wrong</h2>
+<p>A still image with grain baked in has a problem: when macOS scales it to your screen, the grain gets scaled too. On a display smaller than the image, the grain is averaged away and banding can come back. On a larger one, it's enlarged into blotches.</p>
+<h2>How Pane does it</h2>
+<p>In <strong>Pane</strong>, every scene is drawn live at your display's native resolution, and the film grain is added at that same resolution: one grain per physical pixel, on every display, whether it's a MacBook Air or a 6K monitor. So the gradients stay smooth and the texture stays fine, however big the screen.</p>
+<p>The scenes also move slowly, with the weather, the real sun and your day. The grain itself stays put, fixed to each pixel, so it never shimmers or crawls as the colour drifts underneath: like light moving behind a sheet of fine film.</p>
+<p>If you just want stills, our <a href="https://pane.pedrothomaz.pt/wallpapers/?ref=blog-grain">free 5K wallpapers</a> were rendered by Pane with the grain at full resolution. Use the size that matches your screen; see <a href="/blog/mac-wallpaper-resolution/">the right wallpaper size for every Mac</a>.</p>
+<h2>Questions</h2>
+<h3>Why does my gradient wallpaper have stripes?</h3>
+<p>That's banding. Most images have only 256 levels per colour channel, so a subtle gradient stretched across a large screen jumps visibly from one shade to the next. Compression makes it worse.</p>
+<h3>How do I fix banding in a wallpaper?</h3>
+<p>Use an image with fine grain (dithering) at your screen's native resolution, avoid heavily compressed JPEGs, and use an image at least as large as your display so it isn't scaled.</p>
+<h3>Why do gradient wallpapers have grain?</h3>
+<p>A fine grain dithers the gradient: it breaks up the hard steps between shades so your eye sees a smooth transition. It also gives the image a softer, more film-like feel.</p>
+<h2>Try it</h2>
+<p>Pane is a living wallpaper for Mac with native-resolution grain. Try it free for 7 days; after that it's €25 once.</p>
+<p><a class="btn btn-light" href="https://pane.pedrothomaz.pt/?ref=blog-grain">Download Pane</a></p>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <span>© 2026 Pane · Your data, as abstract art.</span>
+  <span><a href="/blog/">Blog</a> · <a href="/wallpapers/">Free wallpapers</a> · <a href="/">Pane, a living wallpaper for Mac</a></span>
+</footer>
+</div>
+</body>
+</html>

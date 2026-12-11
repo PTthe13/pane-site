@@ -139,6 +139,948 @@ Yes. Pane comes with a matching screen saver, can set your Lock Screen to match,
 
 ## Blog posts
 
+# Five ways to make your Mac wallpaper change through the day
+
+The same wallpaper every day goes invisible fast. Your brain stops seeing things that never change. The fix is change, and macOS has more ways to do it than most people know.
+
+Here are five, from simplest to most alive.
+
+## 1. Light and dark (Automatic)
+
+Many of Apple's built-in wallpapers have a light and a dark version. Choose **Automatic** in System Settings → Wallpaper, and set **Appearance** to Auto in System Settings → Appearance. The wallpaper follows light and dark mode.
+
+- **Changes:** twice a day.
+- **Good for:** a gentle day/night difference with zero effort.
+
+## 2. Dynamic Desktop
+
+Apple's Dynamic wallpapers hold several photos of the same scene (dawn, day, dusk, night) and switch between them by the sun's position where you are. Choose a wallpaper marked Dynamic and keep Location Services on.
+
+- **Changes:** a handful of times a day.
+- **Good for:** following daylight. We explain the details, and the common problems, in [macOS dynamic wallpapers, explained](https://pane.pedrothomaz.pt/blog/dynamic-wallpaper-mac/).
+
+## 3. Shuffle a folder of photos
+
+In System Settings → Wallpaper, choose **Add Folder** (or a Photos album), then turn on **auto-rotate** and pick how often: every hour, every day, on login or on wake.
+
+- **Changes:** as often as you like.
+- **Good for:** photo lovers. Mixing photos of different brightness makes icons hard to read on some of them, so curate a set with similar tones.
+
+## 4. Automate it with Shortcuts
+
+The Shortcuts app has a wallpaper action (**Set Wallpaper** or **Set Desktop Picture**, depending on your macOS version). Combine it with a personal automation (a time of day, connecting to a monitor, starting a Focus) and you can, for example, switch to a darker wallpaper at 9 p.m. or a work wallpaper when your Work Focus starts.
+
+- **Changes:** whenever your trigger fires.
+- **Good for:** people who like rules. See also our post on [driving Pane with Shortcuts](https://pane.pedrothomaz.pt/blog/shortcuts-custom-signals/).
+
+## 5. A live wallpaper that follows the world
+
+All of the above swap one still image for another. A live wallpaper changes continuously.
+
+**Pane** is built for exactly this. Its scenes are abstract colour drawn live, and each one is moved by real signals:
+
+- the **real sun** for your location, so mornings, golden hour and night each have their own light;
+- the **weather** for your town (wind, temperature, cloud, rain), refreshed once an hour;
+- optionally **your day**: your next meeting, your battery, how hard your Mac is working.
+
+Changes glide over minutes, so there's never a jarring swap, but the desktop is never quite the same twice. And you can still use rules on top: Pane's Focus filter switches scenes per Focus, and its Shortcuts actions can set a scene on any trigger.
+
+It's light enough to forget about: measured 0.12–0.22 % CPU on one to three displays, and it pauses when the desktop is covered.
+
+## Which one to pick
+
+| You want | Use |
+|---|---|
+| Day and night, nothing else | Automatic (light/dark) |
+| Follow daylight with photos | Dynamic Desktop |
+| Variety from your own photos | Folder shuffle |
+| Rules (time, Focus, display) | Shortcuts + Set Wallpaper |
+| Continuous change with the weather and sun | Pane |
+
+## Questions
+
+### How do I make my Mac wallpaper change automatically?
+
+In System Settings → Wallpaper, add a folder or a Photos album and turn on auto-rotate, choosing how often it changes. For time-of-day changes, pick a Dynamic or Automatic wallpaper.
+
+### Can a Mac wallpaper change with the time of day?
+
+Yes. Dynamic Desktop wallpapers change with the sun's position, and Automatic ones follow light and dark mode. Pane changes continuously with the real sun and the weather.
+
+### Can Shortcuts change my wallpaper on a schedule?
+
+Yes. Use the Set Wallpaper action in a personal automation triggered by a time of day, a Focus or another event.
+
+## Try it
+
+Try Pane free for 7 days. After that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-change)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/wallpaper-changes-throughout-day-mac/
+
+# A calm Mac desktop: a 15-minute customisation guide
+
+Desk setup posts are usually about hardware: the monitor arm, the wood, the lamp. But you spend more time looking at your Mac's screen than at your desk. A few settings change how it *feels* far more than any accessory.
+
+Here's a calm setup you can do in about fifteen minutes. Everything except the last step is built into macOS.
+
+## 1. Slim the Dock
+
+- **System Settings → Desktop & Dock**: switch on **Automatically hide and show the Dock**. You get the bottom of the screen back.
+- Switch off **Show suggested and recent apps in Dock**.
+- Remove apps you open less than once a day: drag them out until "Remove" appears. Spotlight (⌘ Space) opens anything faster anyway.
+
+## 2. Quiet the menu bar
+
+- Hold **⌘** and drag menu bar icons to rearrange them, or drag them off the bar to remove them.
+- In **Control Center** settings, choose "Don't show in menu bar" for anything you rarely touch.
+- Consider **Automatically hide and show the menu bar** if you like a completely clean top edge.
+
+## 3. Clear the desktop
+
+The desktop is the most visible screen on your Mac, and for most people it's a dumping ground.
+
+- Right-click the desktop → **Use Stacks** to fold files into tidy piles.
+- Or hide icons entirely: **Desktop & Dock → Show Items: On Desktop** off. Files still live in the Desktop folder in Finder.
+- Turn off **Click wallpaper to reveal desktop** if you keep clicking it by accident.
+
+## 4. Choose widgets carefully
+
+Desktop widgets can be lovely or noisy. Keep one or two that you actually glance at, like the weather or the calendar, and set them to **Monochrome** style (Desktop & Dock → Widget style) so they sit quietly on top of your wallpaper. Remember they show up in screen shares; see our [screen sharing checklist](https://pane.pedrothomaz.pt/blog/screen-share-ready-mac/).
+
+## 5. Tame notifications
+
+- **System Settings → Notifications**: switch off banners for anything that isn't a person or a deadline.
+- Create a **Focus** for deep work, and allow only the apps and people you need.
+
+Fewer interruptions is the single biggest calm upgrade. We wrote about why in [feel your next meeting instead of reading it](https://pane.pedrothomaz.pt/blog/feel-your-next-meeting/).
+
+## 6. Set a screen saver and Lock Screen you like
+
+You see them every time you step away. Pick something slow. macOS's landscape screen savers are beautiful, and the Lock Screen shows your wallpaper by default.
+
+## 7. Pick a wallpaper that stays fresh
+
+This is where most setups fall down. A beautiful photo looks great on day one and is invisible by day five. A busy one keeps pulling at your eye.
+
+What works for a calm desktop:
+
+- **Soft colour, lots of space.** Gradients and abstract colour fields leave room around icons and windows.
+- **Enough resolution.** See [the right wallpaper size for every Mac](https://pane.pedrothomaz.pt/blog/mac-wallpaper-resolution/).
+- **Slow change.** Something that shifts over hours stays fresh without asking for attention.
+
+That last point is why I made **Pane**. It's a living wallpaper: abstract colour that moves slowly with the weather outside, the real sun where you are and your day. Changes glide over minutes, so you never catch it moving, but the desktop at 8 a.m. is not the desktop at sunset. It comes with a matching screen saver and can set your Lock Screen to match, so the whole Mac feels like one calm thing. Its optional info corner shows the time, weather and your next events in thin type, so you can even drop a widget or two.
+
+It's light, too: we measured 0.12–0.22 % CPU on one to three displays. [Here's how we measured it](https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/).
+
+## Questions
+
+### How do I make my Mac desktop look clean?
+
+Auto-hide the Dock, remove apps you rarely use, use Stacks or hide desktop icons, remove unused menu bar items, and choose a calm wallpaper with soft colour and lots of empty space.
+
+### How do I hide desktop icons on a Mac?
+
+In System Settings → Desktop & Dock, switch off "Show Items: On Desktop". Your files stay in the Desktop folder in Finder.
+
+### What is the best wallpaper for a minimal Mac setup?
+
+Soft, abstract colour with plenty of negative space, at your screen's native resolution. A slowly changing wallpaper stays fresh longer than a static photo.
+
+## Try it
+
+Try Pane free for 7 days. After that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-setup)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/calm-mac-desktop-setup/
+
+# Why gradient wallpapers band, and how grain fixes it
+
+You find a beautiful soft gradient, set it as your wallpaper, and on your big screen it isn't smooth at all. You can see stripes: faint steps where one shade jumps to the next, like contour lines across the sky.
+
+That's **banding**, and it's one of the most common reasons a gradient wallpaper looks cheap. The fix is surprising: add noise.
+
+## Why banding happens
+
+Most images store each colour channel with **8 bits**: 256 levels from dark to light. That sounds like plenty, until you stretch a gradient across a screen 5,000 pixels wide.
+
+Say your gradient goes from a deep violet to a slightly lighter violet. The two colours might be only 30 levels apart. Spread 30 steps across 5,000 pixels and each step is a band about 170 pixels wide, with a hard edge between neighbours. Your eye is very good at seeing edges, so it finds every one.
+
+It gets worse when:
+
+- the gradient is **subtle** (few levels between start and end),
+- the image is **compressed** (JPEG smooths away fine detail, then adds blocky steps),
+- the screen is **large** and **bright**.
+
+Soft, muted gradients, the kind people want for a calm desktop, are the most likely to band.
+
+## Why grain fixes it
+
+The fix is called **dithering**. Instead of letting a whole region sit on one level and then jump, you add a tiny bit of random noise to every pixel. Neighbouring pixels land on slightly different levels, so the hard edges dissolve into a fine texture. Your eye averages the texture and sees a smooth gradient, with more apparent shades than the file actually contains.
+
+Film photographers never had this problem, because film grain did the dithering for them. That's also why a little grain makes a digital gradient feel more physical, more like a print than a screen.
+
+Two details matter:
+
+- **The grain must be fine.** It should be about one pixel in size, at the display's native resolution. Scaled-up grain looks like dirt.
+- **It must be subtle.** Just enough to break the bands, not enough to look noisy.
+
+## Why many grainy wallpapers still look wrong
+
+A still image with grain baked in has a problem: when macOS scales it to your screen, the grain gets scaled too. On a display smaller than the image, the grain is averaged away and banding can come back. On a larger one, it's enlarged into blotches.
+
+## How Pane does it
+
+In **Pane**, every scene is drawn live at your display's native resolution, and the film grain is added at that same resolution: one grain per physical pixel, on every display, whether it's a MacBook Air or a 6K monitor. So the gradients stay smooth and the texture stays fine, however big the screen.
+
+The scenes also move slowly, with the weather, the real sun and your day. The grain itself stays put, fixed to each pixel, so it never shimmers or crawls as the colour drifts underneath: like light moving behind a sheet of fine film.
+
+If you just want stills, our [free 5K wallpapers](https://pane.pedrothomaz.pt/wallpapers/?ref=blog-grain) were rendered by Pane with the grain at full resolution. Use the size that matches your screen; see [the right wallpaper size for every Mac](https://pane.pedrothomaz.pt/blog/mac-wallpaper-resolution/).
+
+## Questions
+
+### Why does my gradient wallpaper have stripes?
+
+That's banding. Most images have only 256 levels per colour channel, so a subtle gradient stretched across a large screen jumps visibly from one shade to the next. Compression makes it worse.
+
+### How do I fix banding in a wallpaper?
+
+Use an image with fine grain (dithering) at your screen's native resolution, avoid heavily compressed JPEGs, and use an image at least as large as your display so it isn't scaled.
+
+### Why do gradient wallpapers have grain?
+
+A fine grain dithers the gradient: it breaks up the hard steps between shades so your eye sees a smooth transition. It also gives the image a softer, more film-like feel.
+
+## Try it
+
+Pane is a living wallpaper for Mac with native-resolution grain. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-grain)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/
+
+# How to set a different wallpaper on each display (and each Space) on Mac
+
+Plug a second monitor into your Mac and you'll often find the same wallpaper on both, or the old one stuck on one of them. macOS can handle every display and every Space separately. The settings just aren't obvious.
+
+## Different wallpapers on each display
+
+1. Open **System Settings → Wallpaper**.
+2. When more than one display is connected, the settings window applies to **the display it's on**. Drag the window to the screen you want to change.
+3. Pick a wallpaper. Only that display changes.
+4. Drag the window to the next display and repeat.
+
+That's it. The trick is in step 2: the settings follow the window.
+
+## Different wallpapers on each Space
+
+Spaces are the extra desktops you make in Mission Control. Many people give each one its own wallpaper, so they can tell at a glance whether they're in "work", "personal" or "music".
+
+1. Go to the Space you want to change (swipe with three or four fingers, or Control + arrow keys).
+2. Open **System Settings → Wallpaper**.
+3. If you see **Show on all Spaces**, switch it off. Now changes apply only to the current Space.
+4. Pick a wallpaper, then move to the next Space and repeat.
+
+If a wallpaper "won't stay", it's almost always because Show on all Spaces is on, or because you changed it on a different display than you thought.
+
+## Make the sizes match
+
+A MacBook screen and a 5K monitor have very different resolutions and shapes. Give each display an image made for it, or a large 5K image that scales down cleanly. Our guide to [wallpaper sizes for every Mac](https://pane.pedrothomaz.pt/blog/mac-wallpaper-resolution/) has the numbers.
+
+## One scene across all your displays
+
+Separate wallpapers are great for telling screens apart. But on a desk with two or three monitors side by side, sometimes you want the opposite: one picture that runs across all of them, like a single window onto something bigger.
+
+With still images that's fiddly. You have to cut a wide panorama into pieces that line up with your exact layout.
+
+**Pane** does it for you. You can choose a scene for each display, or let **one scene flow across all of them**, following how your displays are arranged in System Settings. Because Pane draws its scenes live at each display's native resolution, nothing is stretched, and a breezy day drifts across the whole desk at once.
+
+It stays light even then: we measured 0.22 % CPU and 64 MB of memory with three displays, one of them 5K. And it sleeps on any display where the desktop is covered.
+
+## Questions
+
+### How do I set a different wallpaper on each monitor on a Mac?
+
+Open System Settings → Wallpaper and drag the settings window onto the display you want to change. The choice applies to the display the window is on. Repeat for each display.
+
+### Why does my wallpaper change on every desktop?
+
+"Show on all Spaces" is probably on. Switch it off in System Settings → Wallpaper, and each Space can keep its own wallpaper.
+
+### Can one wallpaper span multiple monitors on a Mac?
+
+Not natively, unless you cut an image into matching pieces yourself. Pane can run one live scene across all your displays, following your display arrangement.
+
+## Try it
+
+Pane is a living wallpaper for Mac: one scene per display, or one across all of them. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-displays)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/different-wallpaper-each-display-mac/
+
+# The right wallpaper size for every Mac
+
+A wallpaper that looks crisp on your phone can look soft and smeared on a Mac. Usually it's simply too small. Mac screens have far more pixels than their size suggests, and macOS stretches anything smaller to fill them.
+
+Here's what size you actually need.
+
+## Native resolutions of recent Macs
+
+These are the physical pixel counts of recent models. Newer models may differ slightly, so check yours in Apple menu → About This Mac → More Info → Displays.
+
+| Mac or display | Native resolution |
+|---|---|
+| MacBook Air 13" (M2 and later) | 2560 × 1664 |
+| MacBook Air 15" | 2880 × 1864 |
+| MacBook Pro 14" | 3024 × 1964 |
+| MacBook Pro 16" | 3456 × 2234 |
+| iMac 24" (4.5K) | 4480 × 2520 |
+| Studio Display (5K) | 5120 × 2880 |
+| Pro Display XDR (6K) | 6016 × 3384 |
+
+## The safe choice: 5K
+
+If you only keep one file, make it **5120 × 2880**. It's 16:9, so it fills an iMac or Studio Display edge to edge, and macOS scales it down cleanly for everything smaller. MacBooks are slightly taller than 16:9 (about 16:10.3), so macOS crops a thin strip from the sides. With abstract images you won't notice. With a photo of a face, you might.
+
+For a MacBook, an image sized for the MacBook itself avoids the crop. That's why our [free wallpapers](https://pane.pedrothomaz.pt/wallpapers/?ref=blog-resolution) come in three sizes: 5120 × 2880 for desktops, 3456 × 2234 for MacBooks and 1290 × 2796 for iPhone.
+
+## Why wallpapers look soft
+
+- **The image is too small.** A 1920 × 1080 image on a 5K display is stretched to more than twice its size in each direction. Nothing can fix that.
+- **"Fill Screen" crops and scales.** Check the option in System Settings → Wallpaper. "Fill" is usually right; "Fit" leaves bars; "Stretch" distorts.
+- **Heavy compression.** Very small JPEGs show blocky artefacts in smooth skies and gradients. Look for high-quality JPEG, PNG or HEIC.
+- **Banding in gradients.** Smooth gradients can show visible steps on large screens. We wrote a whole post on [why gradients band and how grain fixes it](https://pane.pedrothomaz.pt/blog/wallpaper-banding-grain/).
+
+## Multiple displays
+
+Each display can have its own wallpaper, at its own resolution. If you mix a MacBook with a 5K monitor, give each the right file rather than one image for both. More in [different wallpapers on each display](https://pane.pedrothomaz.pt/blog/different-wallpaper-each-display-mac/).
+
+## What about live wallpapers?
+
+A video wallpaper has the same problem as a still, multiplied: a 1080p video on a 5K screen looks soft, and a true 5K video is heavy to decode all day.
+
+**Pane** sidesteps this. Its scenes aren't images or videos; they're drawn live at your display's native resolution, so they're sharp on a MacBook Air and on a 6K display alike. The fine film grain is drawn at native resolution too, one grain per pixel. And it stays light: we measured 0.12–0.22 % CPU on one to three displays, including 5K.
+
+## Questions
+
+### What resolution should a Mac wallpaper be?
+
+At least your display's native resolution. If you want a single file for every Mac, use 5120 × 2880 (5K): it fills iMacs and Studio Displays and scales down cleanly for MacBooks.
+
+### What is the resolution of a MacBook Pro screen?
+
+The 14-inch MacBook Pro is 3024 × 1964 pixels, and the 16-inch is 3456 × 2234. Check your exact model in About This Mac → More Info → Displays.
+
+### Why does my Mac wallpaper look blurry?
+
+Usually it's smaller than your screen, so macOS stretches it. Use an image at least as large as your display's native resolution, with high-quality compression, and "Fill Screen" in System Settings → Wallpaper.
+
+## Try it
+
+Grab a free 5K still from the gallery, or try Pane free for 7 days to have it move. After that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-resolution)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/mac-wallpaper-resolution/
+
+# Drive your wallpaper with your own data using Shortcuts
+
+Out of the box, Pane's scenes move with the weather, the real sun, your next meeting, your battery and how hard your Mac is working. But the most interesting signal is often one only you know about.
+
+Maybe it's how many steps you've walked. How long you've been in focus today. Whether your build is green. How close you are to this month's goal.
+
+Pane has a Shortcuts action for that: **Set Pane Custom Signal.**
+
+## How custom signals work
+
+Pane has three custom signals: **Custom 1, 2 and 3**. Each one takes a number from **0 to 100**.
+
+1. In the **Shortcuts** app, add the **Set Pane Custom Signal** action. Pick a signal and give it a value.
+2. In Pane, open a scene and click one of its inputs (the small chips under the scene's name). Under **From Shortcuts**, choose the custom signal.
+3. That's it. When the value changes, the scene glides to match over about twenty seconds. Nothing jumps.
+
+Pane remembers the last value across restarts. Until you set one, it sits at 50.
+
+You can map a custom signal to any input of any scene, so the same number can speed up Drift, warm up Bloom or tighten Halo, whichever feels right.
+
+## Five recipes
+
+**1. Steps toward a goal.** Use the Health actions to get today's step count. Divide by your goal, multiply by 100, and send it to Custom 1. Map it to a scene's warmth. Your desktop gets warmer as you move more. Run it every hour with a personal automation.
+
+**2. Focus time.** Every time a Focus ends, add the minutes to a number stored in a file, and send the day's total as a share of your target. Watch the desktop fill up over a deep-work day.
+
+**3. Build status (for developers).** Use "Get Contents of URL" on your CI's status API (GitHub Actions, for example) and send 100 for passing, 0 for failing. Map it to a scene's colour or calm. A red build becomes a mood you notice, not a notification you dismiss. Credentials stay in your shortcut, on your Mac.
+
+**4. A number you're watching.** A product's daily sales, a stock price relative to your target, a fundraiser's progress. Fetch it, scale it 0–100, and send it. It's peripheral awareness, without a tab to refresh.
+
+**5. Days to a deadline.** Work out the days left until a launch or an exam, and scale them so 30 days is 0 and launch day is 100. Run it once each morning. Map it to a scene's intensity, so the desktop builds slowly as the date gets closer. (For your inbox you don't need Shortcuts at all: Pane can read Apple Mail's unread count directly, if you opt in.)
+
+## Other actions
+
+Pane also comes with actions to **Set Pane Scene**, **Next Pane Scene**, **Pause Pane**, **Resume Pane** and **Save Pane Moment** (a full-resolution still of what's on screen now). Together with Pane's Focus filter, you can build things like:
+
+- a different scene for writing, coding and meetings,
+- pausing the wallpaper when you start presenting,
+- saving a still of every sunset scene, to collect a month of evenings.
+
+## Private, as always
+
+Shortcuts run on your Mac, and so does Pane. Custom signals never leave the machine; Pane only sees a number between 0 and 100 and has no idea what it means. That's the point: your data, as abstract art.
+
+## Questions
+
+### Can Shortcuts change my Mac wallpaper?
+
+Yes. With Pane you can set the scene, go to the next scene, pause, resume, save a still, and send your own values with "Set Pane Custom Signal".
+
+### What is a Pane custom signal?
+
+One of three values (0–100) you set from Shortcuts and map to any scene input. The scene glides to the new value over about 20 seconds, and Pane remembers it across restarts.
+
+### Does my data leave the Mac?
+
+No. Shortcuts and Pane both run on your Mac, and Pane only ever sees a number between 0 and 100.
+
+## Try it
+
+Pane is a living wallpaper for Mac. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-shortcuts)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/shortcuts-custom-signals/
+
+# Make your Mac screen-share ready in five minutes
+
+Everyone has a screen-sharing story. A message pops up from the wrong person. A desktop full of files called "final_FINAL_v3". A calendar showing a job interview elsewhere.
+
+There's a whole category of apps built only to hide desktop clutter during calls. But most of what you need is already in macOS. Here's a checklist you can set up once.
+
+## 1. Share a window, not your screen
+
+This is the biggest win. Zoom, Meet, Teams and FaceTime all let you share **a single window** instead of the whole display. Your desktop, Dock, menu bar and other apps never appear. Make it your default and the rest of this list becomes a safety net.
+
+## 2. Turn on Do Not Disturb automatically
+
+Go to **System Settings → Notifications** and make sure **"Allow notifications when mirroring or sharing the display"** is switched *off*. macOS will then silence notifications whenever you share. Better still, create a **Focus** for meetings and add your call apps to it.
+
+## 3. Clean the desktop in one move
+
+- Turn on **Stacks** (right-click the desktop → Use Stacks) to fold all your files into neat piles by type.
+- Or hide desktop icons entirely in **System Settings → Desktop & Dock**: switch off "Show Items: On Desktop".
+
+## 4. Hide the Dock
+
+Press **⌥⌘D** to toggle Dock hiding. It's one shortcut to tidy up the bottom of the screen.
+
+## 5. Close what you don't need
+
+Quit the chat, mail and banking tabs before a call. If you have to keep them open, put them on another Space (desktop) and share from a clean one.
+
+## 6. Check your wallpaper and widgets
+
+People forget these. Desktop widgets can show your calendar, reminders and messages to everyone on the call. And if your wallpaper is a family photo, that's in the call too.
+
+This is one place where **Pane** helps quietly. Pane's **info corner** shows your time, weather and next events in a corner of your desktop. It's **automatically hidden from screen sharing and screenshots**. You see your next meeting, and the people on your call see only the wallpaper behind it. (If you'd rather it appear in captures, there's a setting for that.)
+
+The wallpaper itself is abstract colour, with no photos of your kids or your living room. It looks good behind a shared window, and it gives nothing away.
+
+## 7. Do a dry run
+
+Before an important call, start a share with yourself (most apps have a preview) and look at what everyone else sees. Two minutes now saves an awkward moment later.
+
+## The short version
+
+- Share a window.
+- Let macOS silence notifications while sharing.
+- Use Stacks, or hide desktop icons.
+- ⌥⌘D for the Dock.
+- Keep personal widgets and photos off the shared screen.
+
+## Questions
+
+### How do I hide notifications while screen sharing on Mac?
+
+In System Settings → Notifications, switch off "Allow notifications when mirroring or sharing the display". A meeting Focus adds another layer.
+
+### How do I hide desktop icons on a Mac?
+
+In System Settings → Desktop & Dock, switch off showing items on the desktop, or right-click the desktop and choose Use Stacks to tidy them.
+
+### Is Pane's info corner visible when I share my screen?
+
+No. Pane's info corner, with your time, weather and next events, is hidden from screen sharing and screenshots by default. There's a setting to include it if you want.
+
+## Try Pane
+
+Pane is a living wallpaper for Mac: calm colour moved by the weather, the real sun and your day, with an info corner only you can see. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-screenshare)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/screen-share-ready-mac/
+
+# As ignorable as it is interesting: what ambient music teaches wallpapers
+
+In 1978 Brian Eno released *Ambient 1: Music for Airports*. In the liner notes he described what he was after, music that could hold many levels of listening attention, and he summed it up in a line designers still quote: ambient music should be "as ignorable as it is interesting."
+
+That line is the brief for Pane. Here's why we think it applies to anything that lives on your screen all day.
+
+## Two ways to fail
+
+Something that's with you for eight hours can fail in two directions.
+
+**Too interesting.** It wins your attention, and that's the problem. A looping video of a waterfall is lovely for a minute, then noise for the rest of the day. Your eye keeps getting pulled to the movement, because that's what eyes do.
+
+**Too ignorable.** It disappears completely. That's every static wallpaper you've ever had: a beautiful photo on day one, invisible by day five.
+
+Eno's answer was music with no beat to follow and no tune to hum, just slow layers that shift over minutes. If you listen, there's plenty to hear. If you don't, it never interrupts.
+
+## Slow change is the trick
+
+*Music for Airports* uses tape loops of different lengths, so they line up differently each time round. The piece never quite repeats, but it never surprises you either.
+
+We used the same idea for Pane's scenes:
+
+- **Nothing loops.** Each scene is drawn live from slow fields of colour, so you don't see the same frame twice.
+- **Nothing jumps.** When the weather changes or the sun moves, Pane glides to the new state over minutes. You never catch it changing, but every so often you notice it has.
+- **The pace is the design.** The default speed is 1×. You can go anywhere from 0.1× to 10×, but 1× is the speed that's meant to stay out of your way.
+
+## Music that knows where it is
+
+Eno later went further with generative music: pieces that are never finished, made by systems that keep producing. And there's another thread in ambient work: sound made from the place itself, like weather, rooms and traffic.
+
+Pane combines both. Its scenes are generative, and what moves them is the world around you: the wind outside, the real sun, how close your next meeting is, how hard your Mac is working. So the desktop is never quite the same two days running, because no two days are.
+
+## Interesting when you look
+
+The "interesting" half matters too. A calm desktop shouldn't be a dull one. When you do look, there should be something there: grain at the native resolution of your display, colours that have depth, a scene you can tell is alive.
+
+That balance, interesting when you look and quiet when you don't, is the whole of what we're trying to make.
+
+## Questions
+
+### What does "as ignorable as it is interesting" mean?
+
+It's Brian Eno's description of ambient music, from the liner notes of Ambient 1: Music for Airports (1978): music that works whether you listen closely or not at all.
+
+### Why apply ambient design to a wallpaper?
+
+Because a wallpaper is with you all day. Too much motion pulls your attention; a static image disappears within days. Slow, generative change stays interesting without interrupting.
+
+### Does Pane loop like a video?
+
+No. Each scene is drawn live and moved by real signals, so it never repeats, and changes glide over minutes.
+
+## Try it
+
+Pane is a living wallpaper for Mac. Try it free for 7 days; after that it's €25 once. Some music to go with it: *Music for Airports*, on low.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-ambient)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/ambient-design/
+
+# Turn any photo into a moving wallpaper, without uploading it
+
+Most "photo to live wallpaper" tools do one of two things. They add a fake parallax wobble to your picture, or they upload it to a server so an AI can make a video. The first gets old in a day. The second sends your photo to someone else's computer.
+
+Pane does something different. It doesn't animate your photo. It **keeps its colours and lets the photo go.**
+
+## How it works
+
+1. **You give Pane a photo.** Choose one from your Mac. A beach at sunset, a painting you love, your kid's drawing, a screenshot of a film still.
+2. **Pane finds six colours.** It shrinks the image down and finds the six colours that best describe it: the warm sand, the deep blue, that one stripe of pink sky.
+3. **It throws the photo away.** Pane keeps those six colours and nothing else. The photo isn't stored, and it never leaves your Mac.
+4. **It builds a moving scene.** The colours go into one of seven compositions: **flow, bands, bloom, waves, orbs, rings or prism**. Like every Pane scene, it moves slowly with the weather, the sun and your day.
+
+Don't like the result? Click **New Variation**. Pane makes another scene from the same colours, arranged in a new way. Then another. There's no end to it, which is why we call them infinite wallpapers.
+
+When you find one you love, rename it and keep it.
+
+## Photos that work well
+
+- **Sunsets and skies.** Strong, related colours give soft, glowing results.
+- **Paintings.** Try a Rothko, a Hockney pool or a Monet garden. You get the mood without the picture.
+- **Album covers and film stills.** A favourite film's colour grade makes a surprisingly personal desktop.
+- **Your own place.** Your street in autumn, or the sea where you grew up. Nobody else sees the photo; you just feel the colours.
+- **Brand colours.** A designer's trick: drop in a moodboard and get a desktop in your project's palette for the length of the project.
+
+Photos that are almost one colour (a grey day, a white wall) give quiet results. Sometimes that's exactly what you want.
+
+## Why colours, not the photo
+
+We tried keeping the photo. It never worked. A photo on the desktop is something you *look at*, and after a week you stop seeing it. Colours in slow motion are something you *feel*, and they stay fresh because they never sit still.
+
+Keeping just six colours is also the private choice. There's nothing to upload because there's nothing left to upload.
+
+## Free stills, too
+
+If you'd just like something still, our [free wallpaper gallery](https://pane.pedrothomaz.pt/wallpapers/?ref=blog-photo) has 5K wallpapers made with Pane. Inside the app, **Save This Moment** captures any scene as a full-resolution still.
+
+## Questions
+
+### Can I turn my own photo into a live wallpaper on Mac?
+
+Yes. Pane takes any photo, keeps six of its colours and builds a new moving scene from them in one of seven compositions. "New Variation" makes another from the same colours.
+
+### Does Pane upload or store my photo?
+
+No. The photo is processed on your Mac and then discarded. Pane keeps only the six colours.
+
+### What photos work best?
+
+Photos with strong, related colours: sunsets, skies, paintings, album covers and film stills. Nearly single-colour photos give quiet, subtle scenes.
+
+## Try it
+
+Pane is a living wallpaper for Mac with 16 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-photo)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/photo-to-live-wallpaper-mac/
+
+# Working in a room with no window? Put the sky back on your screen
+
+Plenty of us work without a window. Meeting rooms in the middle of an office floor. Basement studios. Spare rooms facing a wall. Late shifts when it's dark outside anyway.
+
+You feel it at the end of the day: you step outside and it's dark, and you have no idea when that happened.
+
+## What the research says (and doesn't)
+
+In 2014, researchers at Northwestern University and the University of Illinois compared office workers with and without windows. The windowless group reported **lower vitality** and **poorer sleep quality**. The study was small, and the researchers themselves call for more work, but the direction matches what most of us already feel. Daylight isn't just light; it's how we keep track of the day.
+
+To be clear, **a wallpaper is not daylight.** It won't set your body clock, and nothing on a screen replaces going outside. If you can, step out at lunch. Light from the real sky is far stronger than any office light.
+
+But there's a smaller thing a window gives you, and a screen *can* give it back: **a sense of what time of day it is, and what it's like outside.**
+
+## A window-shaped desktop
+
+You look at your desktop hundreds of times a day, in between everything else. That makes it a good place for a little bit of sky.
+
+That's what **Pane** does. It's a living wallpaper that follows the world outside, rendered as calm, abstract colour:
+
+- **The real sun.** Pane works out where the sun is for your location, on your Mac. **Horizon** rises with it, warms at golden hour, and fades through twilight into night. It's the actual sun where you are, not a clock guessing.
+- **The weather.** Once an hour Pane fetches the forecast for your town from MET Norway: wind, temperature, cloud, rain. On a windy afternoon your desktop drifts faster. When the clouds come in, it softens.
+- **Slow change.** Everything glides over minutes. You won't notice it changing, but you'll notice it has changed, the way you notice the light in a room.
+
+So the next time you glance past a window, you'll know it's late afternoon and blustery, without opening a weather app or checking a clock.
+
+## Set it up for a windowless room
+
+1. **Choose a sky-led scene.** Horizon, Silk Light or Prism follow the sun most directly. Drift and Bands follow the wind.
+2. **Let one scene span all your displays,** so the "window" stretches across your whole desk.
+3. **Turn on the info corner** if you also want the time and weather in plain words, in quiet type in a corner.
+4. **Leave the speed at 1×.** That's the designed pace. Faster is fun, but slow is what makes it feel like real light.
+
+## Private by design
+
+Pane only needs your town's location for the weather. It makes one request an hour, with no account and no analytics, and everything else is computed on your Mac.
+
+## Questions
+
+### Does working without a window affect wellbeing?
+
+A 2014 Northwestern University study found that office workers without windows reported lower vitality and poorer sleep than those with daylight. The study was small, but it matches what many people feel.
+
+### Can a wallpaper replace daylight?
+
+No. A screen won't set your body clock; going outside is what helps. A sky-led wallpaper can give back a sense of the time of day and the weather, which a windowless room takes away.
+
+### Which Pane scenes follow the sun?
+
+Horizon follows the real sun most directly. Silk Light follows the time of day, and Prism follows the sun's height. Drift and Bands follow the wind.
+
+## Try it
+
+Try Pane free for 7 days. After that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-window)
+
+*Source: Boubekri et al., "Impact of windows and daylight exposure on overall health and sleep quality of office workers", Journal of Clinical Sleep Medicine, 2014.*
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/no-window-office/
+
+# Feel your next meeting instead of reading it
+
+You know the pattern. You finally get deep into something. Then a banner slides in: "Design review in 15 minutes". The focus is gone. For the next quarter of an hour, you're half working and half watching the clock.
+
+The reminder did its job. It also cost you the most valuable thing you had that morning.
+
+## What interruptions actually cost
+
+Gloria Mark at UC Irvine has studied attention at work for about twenty years. Some of her findings are hard to forget:
+
+- In her studies, people's attention on a single screen dropped from around **two and a half minutes** in 2004 to around **75 seconds** a few years later. Later work measured a median closer to **40 seconds**.
+- After an interruption, it can take **over 20 minutes** to return to the original task, and people often handle two other things before they get back.
+
+The exact figures vary between studies, but the direction doesn't: interruptions are expensive, and most of them are ones we invite.
+
+A meeting reminder is a strange one, because you don't want to *forget* the meeting. You just don't want to be *pulled out* fifteen minutes early. What you want is awareness, not an alarm.
+
+## Awareness without an alarm
+
+Think about how you know the day is ending when you're working near a window. Nothing pings you. The light changes, slowly, at the edge of your vision, and at some point you simply know.
+
+You can do the same with a meeting. Pane's **Halo** scene is a soft ring of colour on your desktop that **tightens as your next event gets closer**. Two hours out, it's loose and relaxed. As the meeting nears, it draws in. You don't read a countdown. You glance past a window and think, "oh, getting close."
+
+If you'd rather see the time itself, Pane's **info corner** shows the time, the date, the weather and your next events in small, thin type in a corner of your choice. You choose which calendars it reads, or none. It's information you look at when you want to, rather than information that comes looking for you.
+
+## Make it fit your focus
+
+A few things help this work in practice:
+
+- **Turn off calendar banners for routine meetings** and keep alerts only for the ones you really can't miss. Let the desktop carry the rest.
+- **Use Pane's Focus filter.** It can switch Pane to a scene that matches each Focus: something calmer while you write, something brighter for meetings.
+- **Pick which calendars count.** Your partner's dentist appointment doesn't need to tighten your desktop at work.
+
+All of this stays on your Mac. Pane reads your calendar through macOS only if you opt in, and none of it ever leaves the machine.
+
+## Questions
+
+### How long does it take to refocus after an interruption?
+
+In Gloria Mark's research at UC Irvine, it took over 20 minutes on average to get back to an interrupted task. Figures vary between studies, but interruptions are consistently expensive.
+
+### How can I see my next meeting without notifications on Mac?
+
+Use a peripheral cue. In Pane, the Halo scene tightens as your next event approaches, and the optional info corner shows your next events in quiet type. You can keep banners only for meetings you can't miss.
+
+### Does Pane send my calendar anywhere?
+
+No. Calendar access is opt-in, you choose which calendars it reads, and nothing ever leaves your Mac.
+
+## Try it
+
+Pane is a living wallpaper for Mac, moved by the weather, the real sun and your day. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-meeting)
+
+*Sources: Gloria Mark's research, as reported in her CHI 2016 paper on multitasking and focus, and in interviews with Gallup and Fast Company.*
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/feel-your-next-meeting/
+
+# Calm technology: what a 1995 Xerox PARC paper says about your desktop
+
+In 1995, two researchers at Xerox PARC, Mark Weiser and John Seely Brown, wrote a short paper called *Designing Calm Technology*. Weiser had already coined "ubiquitous computing", the idea that computers would fade into everything around us. This paper asked the next question: if computers are everywhere, how do we stop them from shouting at us all day?
+
+Their answer was to design for the **periphery**.
+
+## The centre and the edge
+
+We attend to the world in two ways. Some things sit at the **centre** of our attention: the sentence you're reading now. Many more sit at the **edge**: the hum of traffic, the light shifting across the room, a colleague's footsteps. We know about them without thinking about them, and if one of them matters, it moves to the centre on its own.
+
+Weiser and Brown argued that good technology should be able to live at that edge, and move between edge and centre when needed. They called it technology that "informs but doesn't demand our focus or attention".
+
+Most of today's software does the opposite. Notifications, badges and banners are all built to drag things into the centre.
+
+## The Dangling String
+
+Their favourite example wasn't a screen at all. It was an artwork by Natalie Jeremijenko at PARC: a plastic string, about eight feet long, hanging from a small motor in the ceiling. The motor was wired to the office's Ethernet. Every packet that passed made it twitch. A quiet network meant a gentle turn every few seconds. A busy one meant a whirling string you could hear.
+
+Nobody had to read a dashboard. You walked past and knew the network was busy, the same way you know it's windy outside.
+
+## Your desktop is the best periphery you have
+
+Think about where your eyes actually rest during a working day. Between windows, past the edge of a document, during a video call: the desktop is always there, half-seen, around everything else. It's a big, quiet, peripheral surface, and almost always it shows a static photo.
+
+That's the idea behind **Pane**. It's a dangling string for your Mac. Each scene is abstract colour, and each one is moved by something real:
+
+- **Drift** follows the wind's direction and speed outside.
+- **Horizon** follows the real sun where you are.
+- **Lava** gets busier when your Mac is working hard.
+- **Halo** tightens as your next meeting gets closer.
+
+There are no numbers, icons or alerts. Changes glide over minutes, so nothing ever jumps and nothing asks for you. When you do glance at the desktop, you just know: windy day, evening coming, meeting soon.
+
+## Calm is a design discipline
+
+Amber Case's book *Calm Technology* (O'Reilly, 2015) turned Weiser and Brown's ideas into practical principles. Two of them guide everything in Pane:
+
+- **Technology should require the smallest possible amount of attention.** So Pane has no notifications and nothing to dismiss.
+- **Technology should inform and create calm.** So the motion is slow, the colours are soft, and the data itself is never shown.
+
+There's a quieter version of calm, too: being able to trust a tool without watching it. Pane has no account and no analytics. Nothing leaves your Mac except one weather request an hour. It uses about 0.1–0.2 % CPU. Calm software shouldn't make you wonder what it's doing.
+
+## Questions
+
+### What is calm technology?
+
+A design idea from Mark Weiser and John Seely Brown at Xerox PARC (1995): technology should inform us at the edge of our attention, and only move to the centre when needed, instead of constantly demanding focus.
+
+### What was the Dangling String?
+
+An artwork by Natalie Jeremijenko at Xerox PARC: a plastic string hanging from a motor in the ceiling that twitched with every packet on the office network, so people could feel network traffic without reading anything.
+
+### How is Pane an example of calm technology?
+
+Pane turns real signals, like the wind, the sun, your next meeting and your Mac's workload, into slow abstract colour on your desktop. There are no numbers, alerts or notifications; you notice changes at a glance.
+
+## Try it
+
+Pane is a living wallpaper for Mac. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-calm)
+
+*Further reading: Weiser & Brown, "Designing Calm Technology" (1995), hosted at johnseelybrown.com; Amber Case, "Calm Technology: Principles and Patterns for Non-Intrusive Design".*
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/calm-technology/
+
+# macOS dynamic wallpapers, explained (and what they can't do)
+
+Apple introduced Dynamic Desktop in macOS Mojave: a wallpaper that shifts from morning to night. Years later it's still one of the most confusing settings on the Mac. Forum threads about macOS Tahoe are full of people asking why their "dynamic" wallpaper looks like a still picture.
+
+Here's how it works, how to fix the common problems, and where its limits are.
+
+## How Dynamic Desktop works
+
+A dynamic wallpaper is a single HEIC file holding several still photos of the same scene: dawn, midday, dusk, night. Inside the file is a table saying which photo to show at which **sun position** or time. macOS works out where the sun is for you and picks the matching photo.
+
+So it isn't animated. It's a slideshow with a few slides a day, timed to the sun. That's why it costs almost nothing, and also why it can look frozen: between two transitions, it is frozen.
+
+## Common problems, and fixes
+
+**"It only switches between light and dark."** Some wallpapers have just two variants, light and dark. In System Settings → Wallpaper, check whether a wallpaper offers "Dynamic" or only "Automatic" (which follows light/dark mode).
+
+**"It never changes."** Make sure you picked the Dynamic option in the wallpaper's menu, not a fixed Light or Dark version.
+
+**"It changes at the wrong time."** Dynamic Desktop needs your location to know where the sun is. Check that Location Services is on in Privacy & Security, and that System Services are allowed to use it. Without it, the timing can be off.
+
+**"Tahoe's landscape wallpapers don't animate."** Users report mixed results here. Some say the landscape wallpapers only move as screen savers and stay still on the desktop; others see them shift through the day. Check what your Mac actually does, and whether Appearance is set to Auto.
+
+## What Dynamic Desktop can't do
+
+Its limits come from its design.
+
+- **It knows the time, not the weather.** A grey, rainy midday looks the same as a bright one.
+- **It has a handful of states.** It shows a few photos per day, with nothing in between.
+- **It doesn't know about you.** Your day, your next meeting, your Mac: none of it is reflected.
+
+That's fine if all you want is a gentle light shift. But the idea behind it, a desktop that reflects the world outside, can go much further.
+
+## Going further: a desktop moved by the real sky
+
+**Pane** takes the same idea and makes it continuous and live:
+
+- It computes the **real sun** for your location on the Mac, with no network needed. Dawn, dusk and night look like dawn, dusk and night, and everything in between is smooth.
+- It reads the **actual weather** where you are, from MET Norway, once an hour: wind speed and direction, temperature, cloud, rain. A windy afternoon drifts faster. A cloudy day is softer.
+- If you opt in, it also reflects **your day**: your next meeting, your battery, how hard your Mac is working.
+
+Changes glide over minutes, so nothing ever jumps. The scenes are abstract colour, not photos, so you never read a number; you notice. Pane also comes with a matching screen saver and can set your Lock Screen to match.
+
+It's light, too: about 0.1–0.2 % CPU on our test machine, because it draws a couple of frames a second and lets macOS blend between them.
+
+## Questions
+
+### Why does my Mac's dynamic wallpaper look like a still picture?
+
+Because it is one, most of the time. A Dynamic Desktop wallpaper is a set of still photos that macOS swaps a few times a day based on the sun's position, so between transitions nothing moves.
+
+### Does Dynamic Desktop need Location Services?
+
+Yes, to know where the sun is for you. Turn on Location Services in System Settings → Privacy & Security, or the timing can be off.
+
+### Is there a wallpaper that follows the real weather on Mac?
+
+Pane does. It follows the real sun computed on your Mac and the weather for your town from MET Norway, refreshed once an hour, and changes smoothly over minutes.
+
+## Try it
+
+Keep Dynamic Desktop if a few photos a day is enough for you. If you want the sky itself, try Pane free for 7 days. After that it's €25 once, with no subscription.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-dynamic)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/dynamic-wallpaper-mac/
+
+# Wallpaper Engine for Mac: why it doesn't exist, and what to use instead
+
+If you've come to the Mac from a Windows PC, you probably miss Wallpaper Engine. It's one of the most popular apps on Steam, and its Workshop holds an enormous library of animated desktops.
+
+The short answer first: **there is no official Mac version.** Steam lists it for Windows only. Be careful with any site offering a "Wallpaper Engine for Mac" download: those are at best unofficial, and at worst malware wearing a familiar name.
+
+The good news is that the Mac has native options, and they're built for macOS instead of ported to it. Which one fits depends on what you liked about Wallpaper Engine.
+
+## "I want video and anime-style scenes"
+
+You want a **video wallpaper app**. These play a looping video behind your icons and usually come with a library you can browse.
+
+- **Backdrop** (Cindori): 4K video wallpapers, playlists and Lock Screen animation, plus a built-in editor.
+- **Wallper**: a large curated 4K library, a one-time price, and pausing on battery.
+- Several free App Store apps with big libraries and in-app purchases.
+
+Check whether they pause when the desktop is covered, because video costs energy. Our [battery post](https://pane.pedrothomaz.pt/blog/live-wallpaper-battery-mac/) shows how to test any of them in Activity Monitor.
+
+## "I want a website or widget as my wallpaper"
+
+**Plash** by Sindre Sorhus turns any web page into your desktop. It's great for dashboards and generative-art sites, and it's free. Bear in mind that a web page is a browser engine running all day.
+
+## "I want the wallpaper to follow the time of day"
+
+macOS does this out of the box with **Dynamic Desktop** wallpapers. For more, apps like **24 Hour Wallpaper** offer many time-synced photo series. These are still images that swap through the day: lovely, cheap on power, but not animated. (We explain how they work in [macOS dynamic wallpapers, explained](https://pane.pedrothomaz.pt/blog/dynamic-wallpaper-mac/).)
+
+## "I want something that feels alive, but calm"
+
+This is the gap we built **Pane** to fill, so take this section with that in mind.
+
+Pane isn't a video player. Its 16 scenes are abstract colour fields rendered live, each moved by a real signal:
+
+- the **wind and weather** where you are,
+- the **real sun** for your location, so dawn looks like dawn,
+- your **next meeting**,
+- your **battery**,
+- and **how hard your Mac is working**.
+
+You never read a number. You just notice that the desktop is drifting faster on a windy day, or warming as the evening comes.
+
+It also turns **any photo into endless moving scenes**. It keeps only six colours from the photo, builds a composition from them, and makes another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
+
+What Pane deliberately doesn't do: video, anime scenes, audio-reactive effects, or anything that tries to grab your attention. If those are why you loved Wallpaper Engine, pick a video app above.
+
+## Quick comparison
+
+| You want | Look at |
+|---|---|
+| Video loops, big library | Backdrop, Wallper |
+| A web page as wallpaper | Plash |
+| Time-of-day photos | Dynamic Desktop, 24 Hour Wallpaper |
+| Calm, live art moved by weather and your day | Pane |
+
+## Questions
+
+### Is there a Wallpaper Engine for Mac?
+
+No. Wallpaper Engine is Windows-only and its developers haven't released a macOS version. Downloads that claim to be "Wallpaper Engine for Mac" are unofficial and can be unsafe.
+
+### What is the best Wallpaper Engine alternative for Mac?
+
+It depends on what you want: Backdrop or Wallper for video loops, Plash for a web page as wallpaper, Dynamic Desktop or 24 Hour Wallpaper for time-of-day photos, and Pane for calm, live abstract scenes moved by the weather and your day.
+
+### Can I use Steam Workshop wallpapers on a Mac?
+
+Not with an official app. Pane takes a different route: it turns any photo's colours into new moving scenes, so you don't need a workshop to get endless wallpapers.
+
+## Try Pane
+
+Pane runs on macOS 14 or later on Apple silicon. It uses about 0.1–0.2 % CPU, has no account, and makes one weather request an hour. Try it free for 7 days; after that it's €25 once.
+
+[Download Pane](https://pane.pedrothomaz.pt/?ref=blog-wallpaper-engine)
+
+---
+Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/wallpaper-engine-mac/
+
 # Do live wallpapers drain your MacBook's battery? We measured ours
 
 It's the first question people ask about any moving wallpaper, and it's a fair one. Search for it and you'll find old forum threads with no answer and vendor FAQs saying "barely". What you won't find is a number.
