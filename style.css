@@ -244,4 +244,4 @@ picture { display: contents; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 16px; }
 .prose th, .prose td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .prose th { color: var(--ink); font-weight: 600; }
-.prose p:last-child a[href*="ref=blog"] { display: inline-flex; align-items: center; height: 50px; padding: 0 22px; border-radius: 14px; background: #fff; color: var(--bg); font-weight: 600; text-decoration: none; }
+.prose .btn { color: var(--bg); text-decoration: none; }

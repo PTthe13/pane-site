@@ -45,6 +45,20 @@ For scale, open Activity Monitor now and compare those figures with your browser
 
 If an app passes all four checks, you can stop worrying about it.
 
+## Questions
+
+### Do live wallpapers drain a MacBook's battery?
+
+It depends on how they're built. Video wallpapers decode 30–60 frames a second all day and keep running behind your windows unless the app pauses them. A wallpaper that draws a few frames a second and pauses when the desktop is hidden has very little effect; screen brightness matters far more.
+
+### How much CPU does Pane use?
+
+We measured 0.12 % CPU and 40 MB of memory with one 5K display, and 0.22 % CPU and 64 MB with three displays, on an M1 Max.
+
+### Does Pane pause on battery or in Low Power Mode?
+
+Yes. By default Pane halves its frame rate on battery, pauses in Low Power Mode, and sleeps when the desktop is covered, an app is full screen or the screen is locked.
+
 ## Try it
 
 Pane is a living wallpaper for Mac: calm, abstract colour moved by your weather, the real sun and your day. Watch it in Activity Monitor yourself during the 7-day free trial. After that it's €25 once, with no subscription.
