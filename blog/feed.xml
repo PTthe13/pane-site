@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
   <title>Pane blog</title><link>https://pane.pedrothomaz.pt/blog/</link><description>Notes from the maker of Pane, a living wallpaper for Mac.</description><language>en</language>
+  <item><title>What&#x27;s new in Pane 0.4: a big clock, a word clock and a year of dots</title><link>https://pane.pedrothomaz.pt/blog/pane-0-4/</link><guid>https://pane.pedrothomaz.pt/blog/pane-0-4/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate><description>Pane 0.4 adds two new info corner layouts, lines for daylight, the year, the moon and a countdown, three new scenes that follow the year, and clouds on Horizon.</description></item>
   <item><title>Five ways to make your Mac wallpaper change through the day</title><link>https://pane.pedrothomaz.pt/blog/wallpaper-changes-throughout-day-mac/</link><guid>https://pane.pedrothomaz.pt/blog/wallpaper-changes-throughout-day-mac/</guid>
     <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate><description>From Apple&#x27;s light and dark wallpapers to shuffled folders, Shortcuts automations and live wallpapers: every way to keep your Mac desktop from going stale, compared.</description></item>
   <item><title>A calm Mac desktop: a 15-minute customisation guide</title><link>https://pane.pedrothomaz.pt/blog/calm-mac-desktop-setup/</link><guid>https://pane.pedrothomaz.pt/blog/calm-mac-desktop-setup/</guid>

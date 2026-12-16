@@ -34,7 +34,7 @@ Pane is not the right pick for: video or anime wallpapers, audio-reactive effect
 ## More features
 
 - Matching screen saver, and Lock Screen match.
-- Shortcuts actions: Set Pane Scene, Next Pane Scene, Pause Pane, Resume Pane, Save Pane Moment, Set Pane Custom Signal (send any value 0–100 from Shortcuts to move a scene).
+- Shortcuts actions: Set Pane Scene, Next Pane Scene, Pause Pane, Resume Pane, Save Pane Moment, Set Pane Custom Signal (send any value 0–100 from Shortcuts to move a scene), Set Pane Countdown (a label and a day for the info corner's countdown).
 - Focus filter: choose a scene, pause, or hide the info corner per Focus.
 - "Save This Moment": a full-resolution still of the current scene.
 - Pauses in Low Power Mode; halves its frame rate on battery.
@@ -54,7 +54,7 @@ Pane is made by Pedro Thomaz, an independent Mac developer in Leiria, Portugal (
 
 ## Scenes
 
-Sixteen scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus and Nocturne. Pick one for every display, or let one scene flow across all of them.
+Nineteen scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus, Nocturne, Watercolour, Seasons and Year Field. Horizon follows the real sun and greys or fogs with the clouds; Seasons follows the time of year (flipped in the southern hemisphere); Year Field shows the year as 365 dots with today glowing. Pick one for every display, or let one scene flow across all of them.
 
 ## Infinite wallpapers from your photos
 
@@ -68,14 +68,19 @@ Motion speed is adjustable from 0.1× to 10× (1× is the designed speed).
 - Mesh: daylight, temperature, wind
 - Lava: your Mac's effort, temperature
 - Prism: sun height, clouds
-- Horizon: the real sun
+- Horizon: the real sun, clouds, humidity
 - Drift: wind direction, speed
 - Bands: temperature, wind, daylight
 - Halo: your next meeting
+- Watercolour: temperature, wind, daylight
+- Seasons: the time of year, wind, daylight
+- Year Field: the day of the year
 
 ## Info corner
 
 - Time, date, the weather and your next events, in thin type in the corner you choose. It can be turned off.
+- Three layouts (since 0.4): Classic (stacked in a corner), Big clock (one huge, thin time) and Word clock (a sentence such as "It's quarter to eleven, and cloudy." plus the next event).
+- Optional lines (since 0.4): daylight left and the day of the year with thin progress bars; the next sunrise or sunset and the moon phase; a countdown ("99 days to …") set in Settings, from a calendar event or with Shortcuts. All computed on the Mac.
 - Pick the calendars it shows, or none at all.
 - Three typefaces: SF Pro, New York or SF Mono.
 - Light or dark text, following the scene behind it.
@@ -138,6 +143,47 @@ Video wallpaper apps loop recorded clips at 30–60 frames a second. Pane draws 
 Yes. Pane comes with a matching screen saver, can set your Lock Screen to match, has Shortcuts actions (set a scene, pause, save a still, send your own values) and a Focus filter.
 
 ## Blog posts
+
+# What's new in Pane 0.4: a big clock, a word clock and a year of dots
+
+Pane has always kept the time in a quiet corner. In 0.4 the corner learns a few new ways to say it, and the scenes learn what time of year it is.
+
+## Three layouts for the info corner
+
+Open **Settings → Info Corner** and pick a layout:
+
+- **Classic.** The corner you know: time, date, weather and your next events, stacked in thin type.
+- **Big clock.** One huge, thin time, with the date and weather above it. It sits behind your windows like a poster, and you can set how big it is.
+- **Word clock.** The time as a sentence: *"It's quarter to eleven, and cloudy."* Your next event follows as a sentence too: *"Design review in twenty minutes."* Times are rounded to five minutes, which is about as precise as a glance needs.
+
+The typeface, corner and light or dark text work as before in every layout.
+
+## Lines for the things you count
+
+Under any layout you can now add:
+
+- **Daylight and the year.** How much daylight is left today, and which day of the year it is, each with a hair-thin bar.
+- **Sun and moon.** The next sunset (or sunrise, after dark) and the moon's phase: *"Sunset 17:12 · First quarter"*.
+- **A countdown.** *"99 days to the summer trip."* Type a name and pick a day in Settings, or choose one of your upcoming calendar events. A small ring fills up over the last hundred days.
+
+The countdown also has a Shortcuts action, **Set Pane Countdown**, so a Shortcut can point it at your next trip or deadline.
+
+## Three new scenes
+
+- **Watercolour.** Soft pigment washes on paper. Cold days paint in blues and greens, warm days in coral and gold.
+- **Seasons.** Frost blue in winter, blossom in spring, bright summer, amber autumn, moving slowly through the year. South of the equator it flips, so July is winter.
+- **Year Field.** The year as 365 dots. Every day so far is lit, today glows, the rest wait. It's the quietest progress bar you'll ever own.
+
+And **Horizon** now reads the clouds: overcast days grey the sky and veil the sun, and on damp, heavy days a soft fog rolls in.
+
+## Still nothing leaves your Mac
+
+Sunrise, sunset, the moon and the time of year are all computed on your Mac from your location. The countdown and your calendar stay there too. Pane 0.4 makes no new requests: the only one is still the hourly weather from MET Norway.
+
+If you already have Pane, Check for Updates brings 0.4 in, at no cost: you paid once and you keep every feature. If you're new, the trial is seven days and Pane is €25 once.
+
+---
+Published 2026-12-16 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/pane-0-4/
 
 # Five ways to make your Mac wallpaper change through the day
 

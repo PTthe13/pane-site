@@ -123,7 +123,12 @@
   </url>
   <url>
     <loc>https://pane.pedrothomaz.pt/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://pane.pedrothomaz.pt/blog/pane-0-4/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://pane.pedrothomaz.pt/img/scenes/yearfield.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://pane.pedrothomaz.pt/blog/wallpaper-changes-throughout-day-mac/</loc>
