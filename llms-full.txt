@@ -7,7 +7,7 @@
 - Platform: macOS 14 or later, Apple silicon.
 - Price: €25 once, lifetime licence. Every scene and every feature. 7-day free trial.
 - Scenes: 16 built-in, plus infinite scenes made from your own photos (seven compositions, endless variations).
-- Current version: 0.3.4.
+- Current version: 0.6.1.
 - Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
 - Buy: https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02
 - Privacy: nothing leaves the Mac except one weather request an hour. Licence keys are checked on the Mac. No account, no analytics, no trackers.
@@ -54,7 +54,7 @@ Pane is made by Pedro Thomaz, an independent Mac developer in Leiria, Portugal (
 
 ## Scenes
 
-Nineteen scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus, Nocturne, Watercolour, Seasons and Year Field. Horizon follows the real sun and greys or fogs with the clouds; Seasons follows the time of year (flipped in the southern hemisphere); Year Field shows the year as 365 dots with today glowing. Pick one for every display, or let one scene flow across all of them.
+Twenty-six scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus, Nocturne, Watercolour, Seasons, Year Field, Day Ribbon, Now Playing, Week Tide, Rain Hours, Warmth Line, Countdown Orbit and Inbox Tide. Since 0.6: Week Tide shows how busy each day of this week is (hours of events, never titles); Rain Hours and Warmth Line show the next 12 hours of rain and the next 24 hours of temperature from the same hourly MET Norway forecast (no extra requests); Countdown Orbit is a ring with one dot per day left of your countdown; Inbox Tide is a sea that rises with your unread mail count (Mail opt-in). Horizon follows the real sun and greys or fogs with the clouds; Seasons follows the time of year (flipped in the southern hemisphere); Year Field shows the year as 365 dots with today glowing; Day Ribbon shows today's calendar events as soft light in their calendar colours (titles are never used); Now Playing takes the colours of the album cover playing in Music or Spotify (for Spotify the cover is downloaded from Spotify's image server; only six colours are kept). Calm mode: while the screen is shared or recorded, Pane freezes the scene and hides the time, weather and calendar, or shows a calm scene you pick. Pick one for every display, or let one scene flow across all of them. With two or more displays, Pane shows a map of your desk with the scene previewed on each display at its own shape; pick one display, several or all. The main window (0.6.1) plays the scene you are looking at live across the top, with a frosted sidebar of pages (On your displays, Abstract, Info, Your scenes, Text on screen, Calm & rotation).
 
 ## Infinite wallpapers from your photos
 
@@ -79,7 +79,7 @@ Motion speed is adjustable from 0.1× to 10× (1× is the designed speed).
 ## Info corner
 
 - Time, date, the weather and your next events, in thin type in the corner you choose. It can be turned off.
-- Three layouts (since 0.4): Classic (stacked in a corner), Big clock (one huge, thin time) and Word clock (a sentence such as "It's quarter to eleven, and cloudy." plus the next event).
+- Nine layouts: Classic (stacked in a corner), Big clock (one huge, thin time) and Word clock (a sentence such as "It's quarter to eleven, and cloudy." plus the next event) since 0.4; since 0.6 Whisper (small time and weather), Calendar page (a big date number), Agenda (the next three events in their calendar colours), Ticker (one line along the bottom edge), Edges (time up the left edge, date down the right) and Ring (a thin clock face whose arc shows daylight gone).
 - Optional lines (since 0.4): daylight left and the day of the year with thin progress bars; the next sunrise or sunset and the moon phase; a countdown ("99 days to …") set in Settings, from a calendar event or with Shortcuts. All computed on the Mac.
 - Pick the calendars it shows, or none at all.
 - Three typefaces: SF Pro, New York or SF Mono.
@@ -138,11 +138,71 @@ Not Pane. It halves its frame rate on battery, pauses in Low Power Mode and slee
 
 Video wallpaper apps loop recorded clips at 30–60 frames a second. Pane draws abstract scenes live from real signals (weather, the sun, your day) at a couple of frames a second, so it never repeats, stays calm and uses very little power.
 
+### Can I put a different wallpaper on each display?
+
+Yes. With two or more displays, Pane asks where a scene should go and shows a small map of your desk, with the scene previewed on each display at its own shape. Pick one display, several, or all of them. You can also let one scene flow across every display.
+
 ### Does Pane have a screen saver, Shortcuts and Focus support?
 
 Yes. Pane comes with a matching screen saver, can set your Lock Screen to match, has Shortcuts actions (set a scene, pause, save a still, send your own values) and a Focus filter.
 
 ## Blog posts
+
+# What's new in Pane 0.6: scenes you can read, nine ways to tell the time and a new window
+
+Most of Pane's scenes are pure colour: you feel the weather in them, but you never read it. Pane 0.6 adds a second kind, scenes you can read at a glance, and gives the rest of the app a new home.
+
+## Five scenes you can read
+
+They live in the new **Info** page, next to Year Field, Day Ribbon and Now Playing.
+
+- **Week Tide.** Seven glowing columns, one for each day of this week, as tall as the day is busy. Today is the bright one. Pane counts the hours of your events, never their titles.
+- **Rain Hours.** The next twelve hours of rain as streaks of light along a horizon. A dry afternoon is a flat, quiet line.
+- **Warmth Line.** The temperature ahead as one glowing line, warm where it climbs and cool where it falls.
+- **Countdown Orbit.** A ring of dots, one for each day left of your countdown, with the number in the middle. The ring is sized to fit: a week, a month, a hundred days, a year.
+- **Inbox Tide.** A calm sea that rises with your unread mail. It only counts; it never reads a message. Mail is opt-in.
+
+Rain Hours and Warmth Line read the hourly forecast Pane already fetches from MET Norway, so there are no new requests.
+
+## Nine ways to tell the time
+
+Text on screen now has nine layouts. The three you know (Classic, Big clock and Word clock) are joined by six more:
+
+- **Whisper.** Just the time and the weather, small, in a corner.
+- **Calendar page.** The date as the big thing, like a page from a desk calendar, with the month, weekday and time beside it.
+- **Agenda.** The time and your next three events, each in its calendar's colour.
+- **Ticker.** Everything on one quiet line along the bottom of the screen (or the top).
+- **Edges.** The time up the left edge, the date and weather down the right.
+- **Ring.** A thin clock face in the middle of the screen; a bright arc shows how much of today's daylight has gone.
+
+They all follow your chosen typeface, and like before they're hidden from screen sharing and screenshots.
+
+## A new window
+
+Pane's main window is new. The scene you're looking at plays live across the whole top of the window, and a frosted sidebar on the left holds the pages: On your displays, Abstract, Info, Your scenes, Text on screen, and Calm & rotation. Each page has an icon drawn for Pane.
+
+## Every display, your way
+
+If you have more than one display, picking a scene no longer changes all of them at once. Pane shows a small map of your desk, with the scene previewed on each display at its own shape. Tick one display, several or all of them, then Done.
+
+## Still nothing leaves your Mac
+
+Your calendar, your mail count and your countdown stay on your Mac. The only request Pane makes is still the hourly weather from MET Norway.
+
+If you already have Pane, Check for Updates brings 0.6 in, at no cost: you paid once and you keep every feature. If you're new, the trial is seven days and Pane is €25 once.
+
+## Questions
+
+### Do the new Info scenes need new permissions?
+
+Week Tide uses Pane's Calendar access, the same one the info corner uses. Inbox Tide needs Mail to be turned on in Settings. Rain Hours, Warmth Line and Countdown Orbit need nothing new.
+
+### Can I still use one scene on every display?
+
+Yes. Pick **All displays** in the chooser, or let one scene flow across all of them in Settings.
+
+---
+Published 2026-12-16 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/pane-0-6/
 
 # What's new in Pane 0.4: a big clock, a word clock and a year of dots
 
