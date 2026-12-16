@@ -215,12 +215,16 @@ picture { display: contents; }
 .wp-hero { position: relative; border-radius: 22px; overflow: hidden; }
 .wp-hero img { border-radius: 0; }
 
-/* MacPip badge in the footer */
+/* Listing badges in the footer, kept together in one row */
+.foot .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .foot .macpip { display: inline-block; line-height: 0; }
 .foot .macpip img { height: 58px; width: auto; }
 /* Product Hunt badge next to it */
 .foot .ph { display: inline-block; line-height: 0; }
 .foot .ph img { height: 54px; width: auto; }
+/* PeerPush badge after them */
+.foot .peerpush { display: inline-block; line-height: 0; }
+.foot .peerpush img { height: 54px; width: auto; }
 
 /* blog */
 .posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 28px 22px; }
