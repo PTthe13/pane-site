@@ -1,5 +1,5 @@
 {
-  "version": "0.3.4",
+  "version": "0.4.0",
   "url": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
-  "notes": "Check for Updates is now in the menu bar menu and the Pane menu. Pane only looks when you ask."
+  "notes": "New info corner layouts (Big clock, Word clock), lines for daylight, the year, sun and moon and a countdown, and three new scenes: Watercolour, Seasons and Year Field."
 }
