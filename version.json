@@ -1,5 +1,5 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "url": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
-  "notes": "A new main window: the scene plays live across the top, with a glass sidebar and icons drawn for Pane. Pick one display, several or all from a map of your desk."
+  "notes": "Calm mode now waits about 15 seconds before hiding the time and weather, so screenshot tools no longer make your text blink."
 }
