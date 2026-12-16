@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "url": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
-  "notes": "Fixes Year Field showing nothing after updating or with one scene across displays. New in the main window: Abstract and Info rows, and a Text on screen row."
+  "notes": "A new welcome for first-time users and a new install window."
 }
