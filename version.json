@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "url": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
-  "notes": "Five new Info scenes, six new text layouts, a tidier main window, and a display chooser for multi-display setups."
+  "notes": "A new main window: the scene plays live across the top, with a glass sidebar and icons drawn for Pane. Pick one display, several or all from a map of your desk."
 }

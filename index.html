@@ -120,6 +120,14 @@
     },
     {
       "@type": "Question",
+      "name": "Can I put a different wallpaper on each display?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. With two or more displays, Pane asks where a scene should go and shows a small map of your desk, with the scene previewed on each display at its own shape. Pick one display, several, or all of them. You can also let one scene flow across every display."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Does Pane have a screen saver, Shortcuts and Focus support?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -146,13 +154,15 @@
     "Twenty-six scenes, moved by real signals: weather, the sun, your calendar, battery and how hard your Mac is working",
     "Weather from MET Norway, refreshed once an hour",
     "Sun position computed on your Mac",
-    "One scene per display, or one scene flowing across all displays",
+    "One scene per display, or one scene flowing across all displays, chosen from a map of your desk",
+    "Info scenes you can read: your week, rain and temperature ahead, a countdown, unread mail, today's calendar, the year",
     "Infinite wallpapers: turn any photo’s colours into new moving scenes, in seven compositions with endless variations",
     "Motion speed from 0.1× to 10×",
-    "Info corner with time, date, weather and next events, hidden from screen sharing and screenshots",
+    "Nine ways to show the time, date, weather and next events over any scene, hidden from screen sharing and screenshots",
+    "Calm mode: the scene goes still and the text steps aside while you share or record your screen",
     "Sleeps when the desktop is covered, an app is full screen or the screen is locked"
   ],
-  "softwareVersion": "0.6.0",
+  "softwareVersion": "0.6.1",
   "downloadUrl": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
   "offers": [
     {
@@ -295,18 +305,19 @@
 <section id="new" class="block" aria-labelledby="new-h">
   <div class="intro">
     <p class="eyebrow">New in 0.6</p>
-    <h2 id="new-h">Five new scenes you can read. Nine ways to tell the time.</h2>
-    <p class="sub">Your week, the rain and the temperature ahead, a countdown and your inbox, drawn as calm light. Six new ways to put the time on screen, and a tidier window to choose them.</p>
+    <h2 id="new-h">Scenes you can read. Nine ways to tell the time. A new window.</h2>
+    <p class="sub">Your week, the rain and the temperature ahead, a countdown and your inbox, drawn as calm light. Six new ways to put the time on screen. And a new window where the scene you’re looking at fills it, live.</p>
   </div>
-  <div class="new04">
+  <div class="new04 four">
     <figure><picture><source type="image/webp" srcset="img/new06/info.webp"><img src="img/new06/info.jpg" alt="Pane’s five new Info scenes: Week Tide’s glowing columns, Rain Hours’ streaks of rain, Warmth Line’s temperature curve, Countdown Orbit’s ring of days and Inbox Tide’s calm sea" loading="lazy" decoding="async" width="1200" height="675"></picture><figcaption>Five new Info scenes<span>Week Tide, Rain Hours, Warmth Line, Countdown Orbit, Inbox Tide</span></figcaption></figure>
     <figure><picture><source type="image/webp" srcset="img/new06/text.webp"><img src="img/new06/text.jpg" alt="Pane’s Calendar page layout: a big thin 16 with December, the weekday, the time and the weather beside it, over the Bloom scene" loading="lazy" decoding="async" width="1200" height="675"></picture><figcaption>Six new text layouts<span>Whisper, Calendar page, Agenda, Ticker, Edges and Ring</span></figcaption></figure>
-    <figure><picture><source type="image/webp" srcset="img/new06/library.webp"><img src="img/new06/library.jpg" alt="Pane’s new main window: a sidebar with Desktop, Abstract, Info, Your scenes, Text on screen and Calm and rotation, the chosen scene playing live above a grid" loading="lazy" decoding="async" width="1200" height="675"></picture><figcaption>A tidier window<span>A sidebar, the scene playing live, and a choice of display when you have more than one</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/new06/library.webp"><img src="img/new06/library.jpg" alt="Pane’s new main window: Year Field playing live across the top, a frosted sidebar with Pane’s own colourful icons for each page, and the Info scenes in a grid below" loading="lazy" decoding="async" width="1200" height="675"></picture><figcaption>A new window<span>The scene plays live across the top, with a glass sidebar and icons drawn for Pane</span></figcaption></figure>
+    <figure><picture><source type="image/webp" srcset="img/new06/chooser.webp"><img src="img/new06/chooser.jpg" alt="Pane’s display chooser: a map of three displays as they sit on the desk, each previewing Year Field at its own shape, two of them ticked, and a Done button" loading="lazy" decoding="async" width="1200" height="675"></picture><figcaption>Every display, your way<span>Pick one display, several, or all of them, from a map of your desk</span></figcaption></figure>
   </div>
   <ul class="ticks">
     <li>Rain Hours and Warmth Line read the forecast Pane already fetches once an hour. No new requests</li>
     <li>Week Tide counts the hours of your events, never their titles. Inbox Tide only counts unread mail</li>
-    <li>With two or more displays, Pane asks where a scene goes: one display, or all of them</li>
+    <li>With two or more displays, Pane asks where a scene goes, and shows it on each display at that display’s own shape</li>
   </ul>
   <p class="sub small"><a href="/blog/pane-0-4/">Also new recently: Big clock, Word clock and the year in dots →</a></p>
 </section>
@@ -378,9 +389,10 @@
     </div>
   </div>
   <div class="stack">
-    <h2 id="corner-h">A quiet corner for the time.</h2>
-    <p class="sub">Time, date, the weather and your next events, in thin type in the corner you choose. Turn it off and only the colour remains.</p>
+    <h2 id="corner-h">Nine quiet ways to show the time.</h2>
+    <p class="sub">Time, date, the weather and your next events, in thin type over any scene. Turn it off and only the colour remains.</p>
     <ul class="ticks">
+      <li>Classic, Big clock, Word clock, Whisper, Calendar page, Agenda, Ticker, Edges or Ring</li>
       <li>Pick the calendars it shows, or none at all</li>
       <li>Three typefaces: SF Pro, New York or SF Mono</li>
       <li>Light or dark text, following the scene behind it</li>
@@ -412,7 +424,7 @@
     <div class="card plan featured">
       <span class="plan-name">Lifetime</span>
       <span><span class="price">€25</span><span class="per"> once</span></span>
-      <ul><li>All scenes, on every display</li><li>Make your own scenes from photos</li><li>Info corner: time, weather, next event</li><li>Your own signal choices</li></ul>
+      <ul><li>All scenes, on every display</li><li>Make your own scenes from photos</li><li>Nine ways to show the time, weather and your day</li><li>Calm mode while you share your screen</li><li>Your own signal choices</li></ul>
       <a class="btn btn-light" href="https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02">Buy Pane</a>
     </div>
   </div>
@@ -464,6 +476,10 @@
     <div class="card qa">
       <h3>How is Pane different from video wallpapers?</h3>
       <p>Video wallpaper apps loop recorded clips at 30–60 frames a second. Pane draws abstract scenes live from real signals (weather, the sun, your day) at a couple of frames a second, so it never repeats, stays calm and uses very little power.</p>
+    </div>
+    <div class="card qa">
+      <h3>Can I put a different wallpaper on each display?</h3>
+      <p>Yes. With two or more displays, Pane asks where a scene should go and shows a small map of your desk, with the scene previewed on each display at its own shape. Pick one display, several, or all of them. You can also let one scene flow across every display.</p>
     </div>
     <div class="card qa">
       <h3>Does Pane have a screen saver, Shortcuts and Focus support?</h3>
