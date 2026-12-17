@@ -258,3 +258,10 @@ picture { display: contents; }
 .prose th, .prose td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .prose th { color: var(--ink); font-weight: 600; }
 .prose .btn { color: var(--bg); text-decoration: none; }
+
+/* Welcome 2027 sale (D65), until 31 January 2027 */
+.sale-bar { text-align: center; padding: 10px 16px; font-size: 14px; color: #fff;
+  background: linear-gradient(90deg, #6b4cff, #ff6fae); }
+.sale-bar a { color: #fff; font-weight: 600; margin-left: 6px; }
+.was { color: var(--muted); font-size: 28px; font-weight: 600; margin-right: 4px; }
+.sale-note { font-size: 13px; font-weight: 600; color: #ffd6ea; margin-top: -10px; }
