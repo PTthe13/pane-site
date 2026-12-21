@@ -38,7 +38,7 @@ Pane isn't a video player. Its 33 scenes are rendered live, most of them abstrac
 
 You never read a number. You just notice that the desktop is drifting faster on a windy day, or warming as the evening comes.
 
-It also turns **any photo into endless moving scenes**: the photo in fog, halftone, duotone, dither, mosaic or risograph, or its colours in one of seven compositions, with another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
+It also turns **any photo into endless moving scenes**: the photo in fog, halftone, duotone, dither, mosaic, risograph or black and white, or its colours in one of seven compositions, with another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
 
 What Pane deliberately doesn't do: video, anime scenes, audio-reactive effects, or anything that tries to grab your attention. If those are why you loved Wallpaper Engine, pick a video app above.
 

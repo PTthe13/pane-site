@@ -13,7 +13,7 @@ Give Pane a photo and pick how it should look. Each effect moves slowly, like ev
 - **Mosaic.** Soft hexagonal tiles that shimmer one by one.
 - **Risograph.** Pink and blue inks on paper, slightly out of register.
 
-The **Style** button switches a photo scene between the six effects and the seven colour compositions you already know. **New Variation** picks another look for you.
+The **Style** button switches a photo scene between the seven effects and the seven colour compositions you already know. **New Variation** picks another look for you.
 
 To make the effects, Pane now keeps a small copy of your photo, at most 1600 pixels wide, on your Mac. It never leaves your Mac, and it's deleted when you delete the scene. Photo scenes you made before 0.7 have no copy, so they keep the colour styles; add the photo again to use the effects.
 
@@ -31,6 +31,12 @@ And three you can read, in the **Info** page:
 - **Sun Path.** Today's arc of the sun as a line of dots over the valley, with sunrise and sunset times at its ends.
 - **Halftone Clock.** The time in big digits made of halftone dots. It follows your 24-hour setting and changes on the minute.
 - **Moon Dunes.** Night dunes under the real moon, lit exactly as it is tonight. Thirty small dots count the lunar month.
+
+## New in 0.7.1
+
+- **Size.** Halftone dots, Dither pixels, Mosaic tiles and film grain come in five sizes, from Fine to Huge. Pick one under **Style**; each scene keeps its own.
+- **Black & White.** A seventh effect: your photo in black and white, a little more contrast and soft film grain that shimmers slowly.
+- Picking a scene for one display now works when one scene spans all your displays.
 
 ## Fixes
 

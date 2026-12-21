@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "url": "https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg",
-  "notes": "Seven new scenes, including Sun Path, Halftone Clock and Moon Dunes, and six effects for your own photos: Fog, Halftone, Duotone, Dither, Mosaic and Risograph."
+  "notes": "Choose the size of the dots, pixels, tiles or grain for each photo scene, and a new Black & White effect with film grain. Picking a scene for one display now works when scenes span all displays."
 }
