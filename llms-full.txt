@@ -6,7 +6,7 @@
 
 - Platform: macOS 14 or later, Apple silicon.
 - Price: €25 once, lifetime licence. Every scene and every feature. 7-day free trial.
-- Scenes: 16 built-in, plus infinite scenes made from your own photos (seven compositions, endless variations).
+- Scenes: 26 built-in, plus infinite scenes made from your own photos (seven compositions, endless variations).
 - Current version: 0.6.1.
 - Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
 - Buy: https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02
@@ -848,7 +848,7 @@ Photos with strong, related colours: sunsets, skies, paintings, album covers and
 
 ## Try it
 
-Pane is a living wallpaper for Mac with 16 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
+Pane is a living wallpaper for Mac with 26 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
 
 [Download Pane](https://pane.pedrothomaz.pt/?ref=blog-photo)
 
@@ -1141,7 +1141,7 @@ macOS does this out of the box with **Dynamic Desktop** wallpapers. For more, ap
 
 This is the gap we built **Pane** to fill, so take this section with that in mind.
 
-Pane isn't a video player. Its 16 scenes are abstract colour fields rendered live, each moved by a real signal:
+Pane isn't a video player. Its 26 scenes are rendered live, and most are abstract colour fields, each moved by a real signal:
 
 - the **wind and weather** where you are,
 - the **real sun** for your location, so dawn looks like dawn,

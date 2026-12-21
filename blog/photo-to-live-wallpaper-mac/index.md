@@ -51,7 +51,7 @@ Photos with strong, related colours: sunsets, skies, paintings, album covers and
 
 ## Try it
 
-Pane is a living wallpaper for Mac with 16 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
+Pane is a living wallpaper for Mac with 26 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
 
 [Download Pane](https://pane.pedrothomaz.pt/?ref=blog-photo)
 

@@ -28,7 +28,7 @@ macOS does this out of the box with **Dynamic Desktop** wallpapers. For more, ap
 
 This is the gap we built **Pane** to fill, so take this section with that in mind.
 
-Pane isn't a video player. Its 16 scenes are abstract colour fields rendered live, each moved by a real signal:
+Pane isn't a video player. Its 26 scenes are rendered live, and most are abstract colour fields, each moved by a real signal:
 
 - the **wind and weather** where you are,
 - the **real sun** for your location, so dawn looks like dawn,
