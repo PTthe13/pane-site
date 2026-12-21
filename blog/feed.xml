@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
   <title>Pane blog</title><link>https://pane.pedrothomaz.pt/blog/</link><description>Notes from the maker of Pane, a living wallpaper for Mac.</description><language>en</language>
+  <item><title>What&#x27;s new in Pane 0.7: effects for your photos and seven new scenes</title><link>https://pane.pedrothomaz.pt/blog/pane-0-7/</link><guid>https://pane.pedrothomaz.pt/blog/pane-0-7/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate><description>Pane 0.7 puts your own photos in fog, halftone dots, duotone, dither, mosaic or risograph, and adds seven new scenes of light on black, including Sun Path, Halftone Clock and Moon Dunes.</description></item>
   <item><title>What&#x27;s new in Pane 0.6: scenes you can read, nine ways to tell the time and a new window</title><link>https://pane.pedrothomaz.pt/blog/pane-0-6/</link><guid>https://pane.pedrothomaz.pt/blog/pane-0-6/</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate><description>Pane 0.6 adds five Info scenes (your week, rain and temperature ahead, a countdown, your inbox), six new ways to show the time, a new main window and a display chooser.</description></item>
   <item><title>What&#x27;s new in Pane 0.4: a big clock, a word clock and a year of dots</title><link>https://pane.pedrothomaz.pt/blog/pane-0-4/</link><guid>https://pane.pedrothomaz.pt/blog/pane-0-4/</guid>

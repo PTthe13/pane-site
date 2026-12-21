@@ -28,7 +28,7 @@ macOS does this out of the box with **Dynamic Desktop** wallpapers. For more, ap
 
 This is the gap we built **Pane** to fill, so take this section with that in mind.
 
-Pane isn't a video player. Its 26 scenes are rendered live, and most are abstract colour fields, each moved by a real signal:
+Pane isn't a video player. Its 33 scenes are rendered live, most of them abstract light and colour, each moved by a real signal:
 
 - the **wind and weather** where you are,
 - the **real sun** for your location, so dawn looks like dawn,
@@ -38,7 +38,7 @@ Pane isn't a video player. Its 26 scenes are rendered live, and most are abstrac
 
 You never read a number. You just notice that the desktop is drifting faster on a windy day, or warming as the evening comes.
 
-It also turns **any photo into endless moving scenes**. It keeps only six colours from the photo, builds a composition from them, and makes another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
+It also turns **any photo into endless moving scenes**: the photo in fog, halftone, duotone, dither, mosaic or risograph, or its colours in one of seven compositions, with another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
 
 What Pane deliberately doesn't do: video, anime scenes, audio-reactive effects, or anything that tries to grab your attention. If those are why you loved Wallpaper Engine, pick a video app above.
 
@@ -63,7 +63,7 @@ It depends on what you want: Backdrop or Wallper for video loops, Plash for a we
 
 ### Can I use Steam Workshop wallpapers on a Mac?
 
-Not with an official app. Pane takes a different route: it turns any photo's colours into new moving scenes, so you don't need a workshop to get endless wallpapers.
+Not with an official app. Pane takes a different route: it turns any photo into new moving scenes, so you don't need a workshop to get endless wallpapers.
 
 ## Try Pane
 

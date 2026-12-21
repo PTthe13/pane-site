@@ -6,8 +6,8 @@
 
 - Platform: macOS 14 or later, Apple silicon.
 - Price: €25 once, lifetime licence. Every scene and every feature. 7-day free trial.
-- Scenes: 26 built-in, plus infinite scenes made from your own photos (seven compositions, endless variations).
-- Current version: 0.6.1.
+- Scenes: 33 built-in, plus infinite scenes made from your own photos (six photo effects and seven colour compositions, endless variations).
+- Current version: 0.7.0.
 - Download: https://github.com/PTthe13/pane-site/releases/latest/download/Pane.dmg
 - Buy: https://buy.stripe.com/14A28s4WW9Lj9243iFd3i02
 - Privacy: nothing leaves the Mac except one weather request an hour. Licence keys are checked on the Mac. No account, no analytics, no trackers.
@@ -54,11 +54,11 @@ Pane is made by Pedro Thomaz, an independent Mac developer in Leiria, Portugal (
 
 ## Scenes
 
-Twenty-six scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus, Nocturne, Watercolour, Seasons, Year Field, Day Ribbon, Now Playing, Week Tide, Rain Hours, Warmth Line, Countdown Orbit and Inbox Tide. Since 0.6: Week Tide shows how busy each day of this week is (hours of events, never titles); Rain Hours and Warmth Line show the next 12 hours of rain and the next 24 hours of temperature from the same hourly MET Norway forecast (no extra requests); Countdown Orbit is a ring with one dot per day left of your countdown; Inbox Tide is a sea that rises with your unread mail count (Mail opt-in). Horizon follows the real sun and greys or fogs with the clouds; Seasons follows the time of year (flipped in the southern hemisphere); Year Field shows the year as 365 dots with today glowing; Day Ribbon shows today's calendar events as soft light in their calendar colours (titles are never used); Now Playing takes the colours of the album cover playing in Music or Spotify (for Spotify the cover is downloaded from Spotify's image server; only six colours are kept). Calm mode: while the screen is shared or recorded, Pane freezes the scene and hides the time, weather and calendar, or shows a calm scene you pick. Pick one for every display, or let one scene flow across all of them. With two or more displays, Pane shows a map of your desk with the scene previewed on each display at its own shape; pick one display, several or all. The main window (0.6.1) plays the scene you are looking at live across the top, with a frosted sidebar of pages (On your displays, Abstract, Info, Your scenes, Text on screen, Calm & rotation).
+Thirty-three scenes: Bloom, Pebbles, Silk Light, Mesh, Lava, Prism, Horizon, Drift, Bands, Halo, Dune, Lagoon, Aurora, Ember, Citrus, Nocturne, Watercolour, Seasons, Valley, Spectrum, Afterglow, Halftone, Year Field, Day Ribbon, Now Playing, Week Tide, Rain Hours, Warmth Line, Countdown Orbit, Inbox Tide, Sun Path, Halftone Clock and Moon Dunes. Since 0.7: Valley is a warm glow in a dark valley that follows the real sun; Spectrum is glassy arcs with rainbow edges; Afterglow is a luminous arc over a red veil; Halftone is a band of light in hexagonal dots; Sun Path shows today's sun arc with sunrise and sunset times; Halftone Clock shows the time in halftone digits; Moon Dunes shows night dunes under the real moon phase with the lunar month as 30 dots. Photo scenes can use six effects on the photo itself (fog, halftone, duotone, dither, mosaic, risograph). Since 0.6: Week Tide shows how busy each day of this week is (hours of events, never titles); Rain Hours and Warmth Line show the next 12 hours of rain and the next 24 hours of temperature from the same hourly MET Norway forecast (no extra requests); Countdown Orbit is a ring with one dot per day left of your countdown; Inbox Tide is a sea that rises with your unread mail count (Mail opt-in). Horizon follows the real sun and greys or fogs with the clouds; Seasons follows the time of year (flipped in the southern hemisphere); Year Field shows the year as 365 dots with today glowing; Day Ribbon shows today's calendar events as soft light in their calendar colours (titles are never used); Now Playing takes the colours of the album cover playing in Music or Spotify (for Spotify the cover is downloaded from Spotify's image server; only six colours are kept). Calm mode: while the screen is shared or recorded, Pane freezes the scene and hides the time, weather and calendar, or shows a calm scene you pick. Pick one for every display, or let one scene flow across all of them. With two or more displays, Pane shows a map of your desk with the scene previewed on each display at its own shape; pick one display, several or all. The main window (0.6.1) plays the scene you are looking at live across the top, with a frosted sidebar of pages (On your displays, Abstract, Info, Your scenes, Text on screen, Calm & rotation).
 
 ## Infinite wallpapers from your photos
 
-Give Pane any photo: it keeps only six colours and turns them into a new moving scene in one of seven compositions (flow, bands, bloom, waves, orbs, rings, prism). "New Variation" makes another from the same colours, so the supply is endless. Scenes can be renamed and kept. The photo never leaves the Mac and is not stored.
+Give Pane any photo: it becomes a new moving scene, either the photo itself in one of six effects (fog, halftone, duotone, dither, mosaic, risograph) or its colours in one of seven compositions (flow, bands, bloom, waves, orbs, rings, prism). "New Variation" makes another, so the supply is endless. Scenes can be renamed and kept. The photo never leaves the Mac; Pane keeps a small copy (at most 1600 px) for the effects and deletes it with the scene.
 
 Motion speed is adjustable from 0.1× to 10× (1× is the designed speed).
 
@@ -108,7 +108,7 @@ A Mac with Apple silicon, running macOS 14 or later.
 
 ### Can I make my own wallpapers?
 
-Yes. Give Pane any photo and it turns the photo's colours into a new moving scene, in one of seven compositions. One click makes another variation, so the supply is endless. You can rename your scenes and keep as many as you like. Pane keeps only six colours, never the photo.
+Yes. Give Pane any photo and it turns it into a new moving scene: with fog drifting through it, as halftone dots, a duotone, a dither, a mosaic or a risograph print, or as its colours alone in one of seven compositions. One click makes another variation, so the supply is endless. You can rename your scenes and keep as many as you like. Your photo stays on your Mac: Pane keeps a small copy for the effects and deletes it with the scene.
 
 ### How much does Pane cost?
 
@@ -147,6 +147,60 @@ Yes. With two or more displays, Pane asks where a scene should go and shows a sm
 Yes. Pane comes with a matching screen saver, can set your Lock Screen to match, has Shortcuts actions (set a scene, pause, save a still, send your own values) and a Focus filter.
 
 ## Blog posts
+
+# What's new in Pane 0.7: effects for your photos and seven new scenes
+
+Until now, Pane turned your photos into colour: it kept six colours and let the picture go. It's a lovely way to get a calm desktop, but every result had the same soft, blurred feel. Pane 0.7 works with the photo itself.
+
+## Six effects for your photos
+
+Give Pane a photo and pick how it should look. Each effect moves slowly, like every Pane scene.
+
+- **Fog.** Fog drifts through your photo, thick near the ground and thinner higher up. Humid days bring in more of it.
+- **Halftone.** Your photo printed in round dots, bigger where it's brighter, with a slow wave of light passing through.
+- **Duotone.** Your photo in navy, magenta and peach, its bright parts glowing. Cold days turn it icy blue.
+- **Dither.** Two colours and a pixel pattern, like an old Mac screen. The pixels fade in and out instead of flickering.
+- **Mosaic.** Soft hexagonal tiles that shimmer one by one.
+- **Risograph.** Pink and blue inks on paper, slightly out of register.
+
+The **Style** button switches a photo scene between the six effects and the seven colour compositions you already know. **New Variation** picks another look for you.
+
+To make the effects, Pane now keeps a small copy of your photo, at most 1600 pixels wide, on your Mac. It never leaves your Mac, and it's deleted when you delete the scene. Photo scenes you made before 0.7 have no copy, so they keep the colour styles; add the photo again to use the effects.
+
+## Seven new scenes
+
+Four are light on black, each moved by something real:
+
+- **Valley.** A warm glow in a dark valley. It follows the real sun across the sky and sinks behind the hills at night.
+- **Spectrum.** Glassy arcs on midnight blue, every edge split into a thin rainbow. A warm flare rides along with the sun.
+- **Afterglow.** One luminous arc over a soft red veil. Clouds pull it out of focus, the wind sways it.
+- **Halftone.** A band of light printed in tiny dots. Damp air makes the dots bigger.
+
+And three you can read, in the **Info** page:
+
+- **Sun Path.** Today's arc of the sun as a line of dots over the valley, with sunrise and sunset times at its ends.
+- **Halftone Clock.** The time in big digits made of halftone dots. It follows your 24-hour setting and changes on the minute.
+- **Moon Dunes.** Night dunes under the real moon, lit exactly as it is tonight. Thirty small dots count the lunar month.
+
+## Fixes
+
+- The clock and moon scenes fit vertical displays.
+- When one scene spans several displays, a photo scene now fills each display with the whole photo, instead of slicing it across them.
+
+If you already have Pane, Check for Updates brings 0.7 in, at no cost. If you're new, the trial is seven days and Pane is €25 once.
+
+## Questions
+
+### Does Pane upload my photo?
+
+No. Pane keeps a small copy of it on your Mac for the effects, and nothing else sees it. Deleting the scene deletes the copy.
+
+### Can I still turn a photo into colours only?
+
+Yes. Open **Style** and choose one of the seven colour compositions, like Flow, Bands or Orbs.
+
+---
+Published 2026-12-21 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/pane-0-7/
 
 # What's new in Pane 0.6: scenes you can read, nine ways to tell the time and a new window
 
@@ -799,16 +853,16 @@ Published 2026-12-11 by Pedro Thomaz · https://pane.pedrothomaz.pt/blog/ambient
 
 Most "photo to live wallpaper" tools do one of two things. They add a fake parallax wobble to your picture, or they upload it to a server so an AI can make a video. The first gets old in a day. The second sends your photo to someone else's computer.
 
-Pane does something different. It doesn't animate your photo. It **keeps its colours and lets the photo go.**
+Pane does something different, all on your Mac. It can **keep just the photo's colours** and build a calm, moving scene from them, or, since Pane 0.7, **put the photo itself in a slow effect**: fog, halftone dots, duotone, dither, mosaic or risograph.
 
 ## How it works
 
 1. **You give Pane a photo.** Choose one from your Mac. A beach at sunset, a painting you love, your kid's drawing, a screenshot of a film still.
 2. **Pane finds six colours.** It shrinks the image down and finds the six colours that best describe it: the warm sand, the deep blue, that one stripe of pink sky.
-3. **It throws the photo away.** Pane keeps those six colours and nothing else. The photo isn't stored, and it never leaves your Mac.
-4. **It builds a moving scene.** The colours go into one of seven compositions: **flow, bands, bloom, waves, orbs, rings or prism**. Like every Pane scene, it moves slowly with the weather, the sun and your day.
+3. **It keeps a small copy, on your Mac.** For the photo effects, Pane keeps a copy of the photo at most 1600 pixels wide. It never leaves your Mac, and it's deleted with the scene.
+4. **It builds a moving scene.** Either the photo in one of six effects (**fog, halftone, duotone, dither, mosaic or risograph**), or its colours in one of seven compositions (**flow, bands, bloom, waves, orbs, rings or prism**). Like every Pane scene, it moves slowly with the weather, the sun and your day.
 
-Don't like the result? Click **New Variation**. Pane makes another scene from the same colours, arranged in a new way. Then another. There's no end to it, which is why we call them infinite wallpapers.
+Don't like the result? Choose another look under **Style**, or click **New Variation** and Pane picks one for you. Then another. There's no end to it, which is why we call them infinite wallpapers.
 
 When you find one you love, rename it and keep it.
 
@@ -822,11 +876,11 @@ When you find one you love, rename it and keep it.
 
 Photos that are almost one colour (a grey day, a white wall) give quiet results. Sometimes that's exactly what you want.
 
-## Why colours, not the photo
+## Why not just the photo
 
-We tried keeping the photo. It never worked. A photo on the desktop is something you *look at*, and after a week you stop seeing it. Colours in slow motion are something you *feel*, and they stay fresh because they never sit still.
+A plain photo on the desktop is something you *look at*, and after a week you stop seeing it. Colours in slow motion, or a photo with fog drifting through it, are something you *feel*, and they stay fresh because they never sit still.
 
-Keeping just six colours is also the private choice. There's nothing to upload because there's nothing left to upload.
+It's also the private choice. Everything happens on your Mac: there's no server to upload to.
 
 ## Free stills, too
 
@@ -836,11 +890,11 @@ If you'd just like something still, our [free wallpaper gallery](https://pane.pe
 
 ### Can I turn my own photo into a live wallpaper on Mac?
 
-Yes. Pane takes any photo, keeps six of its colours and builds a new moving scene from them in one of seven compositions. "New Variation" makes another from the same colours.
+Yes. Pane takes any photo and turns it into a moving scene: the photo itself in fog, halftone, duotone, dither, mosaic or risograph, or its colours in one of seven compositions. "New Variation" makes another.
 
 ### Does Pane upload or store my photo?
 
-No. The photo is processed on your Mac and then discarded. Pane keeps only the six colours.
+No. Pane keeps a small copy of the photo on your Mac for the effects, and deletes it with the scene. Nothing is uploaded.
 
 ### What photos work best?
 
@@ -848,7 +902,7 @@ Photos with strong, related colours: sunsets, skies, paintings, album covers and
 
 ## Try it
 
-Pane is a living wallpaper for Mac with 26 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
+Pane is a living wallpaper for Mac with 33 built-in scenes, plus the infinite ones you make. Try it free for 7 days; after that it's €25 once.
 
 [Download Pane](https://pane.pedrothomaz.pt/?ref=blog-photo)
 
@@ -1141,7 +1195,7 @@ macOS does this out of the box with **Dynamic Desktop** wallpapers. For more, ap
 
 This is the gap we built **Pane** to fill, so take this section with that in mind.
 
-Pane isn't a video player. Its 26 scenes are rendered live, and most are abstract colour fields, each moved by a real signal:
+Pane isn't a video player. Its 33 scenes are rendered live, most of them abstract light and colour, each moved by a real signal:
 
 - the **wind and weather** where you are,
 - the **real sun** for your location, so dawn looks like dawn,
@@ -1151,7 +1205,7 @@ Pane isn't a video player. Its 26 scenes are rendered live, and most are abstrac
 
 You never read a number. You just notice that the desktop is drifting faster on a windy day, or warming as the evening comes.
 
-It also turns **any photo into endless moving scenes**. It keeps only six colours from the photo, builds a composition from them, and makes another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
+It also turns **any photo into endless moving scenes**: the photo in fog, halftone, duotone, dither, mosaic or risograph, or its colours in one of seven compositions, with another whenever you click "New Variation". So you won't run out of wallpapers, even without a Workshop.
 
 What Pane deliberately doesn't do: video, anime scenes, audio-reactive effects, or anything that tries to grab your attention. If those are why you loved Wallpaper Engine, pick a video app above.
 
@@ -1176,7 +1230,7 @@ It depends on what you want: Backdrop or Wallper for video loops, Plash for a we
 
 ### Can I use Steam Workshop wallpapers on a Mac?
 
-Not with an official app. Pane takes a different route: it turns any photo's colours into new moving scenes, so you don't need a workshop to get endless wallpapers.
+Not with an official app. Pane takes a different route: it turns any photo into new moving scenes, so you don't need a workshop to get endless wallpapers.
 
 ## Try Pane
 
