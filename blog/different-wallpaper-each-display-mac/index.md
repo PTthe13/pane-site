@@ -32,7 +32,7 @@ Separate wallpapers are great for telling screens apart. But on a desk with two 
 
 With still images that's fiddly. You have to cut a wide panorama into pieces that line up with your exact layout.
 
-**Pane** does it for you. You can choose a scene for each display, or let **one scene flow across all of them**, following how your displays are arranged in System Settings. Because Pane draws its scenes live at each display's native resolution, nothing is stretched, and a breezy day drifts across the whole desk at once.
+**Pane** does it for you. You can choose a scene for each display, or let **one scene flow across all of them**, following how your displays are arranged in System Settings. Because Pane draws its scenes live in each display's own shape, nothing is stretched, and a breezy day drifts across the whole desk at once.
 
 It stays light even then: we measured 0.22 % CPU and 64 MB of memory with three displays, one of them 5K. And it sleeps on any display where the desktop is covered.
 

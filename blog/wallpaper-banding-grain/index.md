@@ -35,7 +35,7 @@ A still image with grain baked in has a problem: when macOS scales it to your sc
 
 ## How Pane does it
 
-In **Pane**, every scene is drawn live at your display's native resolution, and the film grain is added at that same resolution: one grain per physical pixel, on every display, whether it's a MacBook Air or a 6K monitor. So the gradients stay smooth and the texture stays fine, however big the screen.
+In **Pane**, every scene is drawn live, and the film grain is laid on top at your display's native resolution: one grain per physical pixel, on every display, whether it's a MacBook Air or a 6K monitor. So the gradients stay smooth and the texture stays fine, however big the screen.
 
 The scenes also move slowly, with the weather, the real sun and your day. The grain itself stays put, fixed to each pixel, so it never shimmers or crawls as the colour drifts underneath: like light moving behind a sheet of fine film.
 
